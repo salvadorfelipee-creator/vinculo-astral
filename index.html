@@ -1,0 +1,2438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vínculo Astral — Sinastria, Pós-Término &amp; Mapa Astral 2027</title>
+  <meta name="description" content="Descubra sua compatibilidade real (144 combinações), como cada signo reage à separação, seu Mapa Astral completo com Sol, Lua, Ascendente, Vênus e Marte, e o Almanaque 2027. 100% sem anúncios." />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F8F4EC;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F1EBE0;
+      --ink: #14161F;
+      --ink-soft: #4A4D59;
+      --ink-muted: #727683;
+      --gold: #B88A44;
+      --gold-light: #E2C182;
+      --gold-bg: #FBF6EC;
+      --terra: #B5584A;
+      --terra-bg: #FBF0EE;
+      --sage: #3F6350;
+      --sage-bg: #EDF4F0;
+      --line: rgba(20, 22, 31, 0.11);
+      --radius: 20px;
+      --shadow-sm: 0 6px 20px rgba(20, 22, 31, 0.05);
+      --shadow-md: 0 18px 46px rgba(20, 22, 31, 0.09);
+      --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --sans: 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+    .serif { font-family: var(--serif); }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    .hidden { display: none !important; }
+
+    /* Top Promo Bar */
+    .promo-strip {
+      background: var(--ink);
+      color: #F8F4EC;
+      font-size: 0.82rem;
+      border-bottom: 1px solid rgba(226, 193, 130, 0.22);
+    }
+    .promo-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      padding: 8px 16px;
+      text-align: center;
+    }
+    .promo-inner strong { color: var(--gold-light); }
+    .promo-btn {
+      background: var(--gold);
+      color: #FFFFFF;
+      border: none;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .promo-btn:hover { background: #A27636; }
+
+    /* Sticky Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(248, 244, 236, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 12px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1.5px solid var(--gold-light);
+    }
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 1.48rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1;
+    }
+    .brand-sub {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .link-btn {
+      background: transparent;
+      border: none;
+      color: var(--ink-soft);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 6px 8px;
+    }
+    .link-btn:hover { color: var(--ink); }
+    .badge-count {
+      display: inline-grid;
+      place-items: center;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      margin-left: 4px;
+      border-radius: 999px;
+      background: var(--terra);
+      color: #fff;
+      font-size: 0.68rem;
+      font-weight: 800;
+    }
+    .badge-count:empty { display: none; }
+    .vip-pill {
+      background: var(--sage-bg);
+      color: var(--sage);
+      border: 1px solid rgba(63, 99, 80, 0.25);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      font-family: var(--sans);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 11px 20px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.14s ease, background 0.18s ease, box-shadow 0.18s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-sm { padding: 8px 15px; font-size: 0.82rem; border-radius: 999px; }
+    .btn-lg { padding: 15px 28px; font-size: 1rem; border-radius: 14px; }
+    .btn-primary {
+      background: var(--ink);
+      color: #F8F4EC;
+      box-shadow: 0 10px 24px rgba(20, 22, 31, 0.18);
+    }
+    .btn-primary:hover { background: #232635; }
+    .btn-gold {
+      background: var(--gold);
+      color: #FFFFFF;
+      box-shadow: 0 10px 24px rgba(184, 138, 68, 0.28);
+    }
+    .btn-gold:hover { background: #A27636; }
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--ink);
+      border-color: var(--line);
+    }
+    .btn-outline:hover { background: var(--bg-soft); }
+
+    /* Hero */
+    .hero {
+      padding: 44px 0 26px;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: var(--gold-bg);
+      border: 1px solid rgba(184, 138, 68, 0.28);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.45rem, 5.2vw, 3.85rem);
+      line-height: 1.04;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      max-width: 820px;
+      margin: 0 auto 14px;
+    }
+    .hero p {
+      font-size: 1.04rem;
+      color: var(--ink-soft);
+      max-width: 650px;
+      margin: 0 auto 24px;
+    }
+
+    /* Tabs Navigation */
+    .tabs-bar {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin: 10px auto 28px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px;
+      width: fit-content;
+      max-width: 100%;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
+      font-family: var(--sans);
+      font-size: 0.86rem;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .tab-btn:hover { color: var(--ink); background: var(--bg-soft); }
+    .tab-btn.active {
+      background: var(--ink);
+      color: #F8F4EC;
+    }
+
+    /* Main Panel Card */
+    .panel {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 34px;
+    }
+    .panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .panel-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 3vw, 2.3rem);
+      line-height: 1.08;
+      font-weight: 700;
+    }
+    .panel-head p { color: var(--ink-soft); font-size: 0.94rem; margin-top: 4px; max-width: 600px; }
+
+    /* Forms */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .form-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .person-box {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .person-box-title {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .field { display: flex; flex-direction: column; gap: 5px; }
+    .field label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+    .field input, .field select {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 11px;
+      border: 1.5px solid rgba(20, 22, 31, 0.14);
+      background: #FFFFFF;
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 0.93rem;
+      outline: none;
+      transition: border-color 0.16s ease;
+    }
+    .field input:focus, .field select:focus { border-color: var(--gold); }
+    .form-footer {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .field input[type="checkbox"] { width: auto; flex-shrink: 0; }
+    .check-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      color: var(--ink-soft);
+      cursor: pointer;
+    }
+
+    /* Calculating Loader (Nebula-inspired anticipation) */
+    .calc-loader {
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--ink);
+      color: #F8F4EC;
+      border-radius: 20px;
+      margin-top: 22px;
+    }
+    .orbit-spinner {
+      width: 68px;
+      height: 68px;
+      border: 2px solid rgba(226, 193, 130, 0.25);
+      border-top-color: var(--gold-light);
+      border-radius: 50%;
+      margin: 0 auto 18px;
+      animation: spin 0.9s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .calc-loader p { color: var(--gold-light); font-weight: 600; font-size: 0.96rem; }
+
+    /* Results Layout */
+    .result-wrap { margin-top: 26px; display: flex; flex-direction: column; gap: 20px; }
+    .score-hero {
+      background: var(--ink);
+      color: #F8F4EC;
+      border-radius: 22px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 190px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .score-ring {
+      width: 170px;
+      height: 170px;
+      border-radius: 50%;
+      border: 3px solid var(--gold-light);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+      background: radial-gradient(circle, rgba(184,138,68,0.18), transparent 72%);
+    }
+    .score-ring .num {
+      font-family: var(--serif);
+      font-size: 3.4rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--gold-light);
+    }
+    .score-ring .lbl {
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-top: 4px;
+    }
+    .score-meta h3 {
+      font-family: var(--serif);
+      font-size: 2rem;
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+    .score-aspect {
+      display: inline-block;
+      color: var(--gold-light);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .score-meta p { color: #DED8CC; font-size: 0.96rem; margin-bottom: 14px; }
+    .metric-bars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 8px;
+    }
+    .m-bar-head { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 5px; }
+    .m-track { height: 7px; border-radius: 999px; background: rgba(255,255,255,0.14); overflow: hidden; }
+    .m-fill { height: 100%; border-radius: 999px; background: var(--gold-light); transition: width 0.6s ease; }
+
+    .m-track-light { height: 9px; border-radius: 999px; background: var(--bg-soft); overflow: hidden; }
+    .m-fill-terra { height: 100%; border-radius: 999px; background: var(--terra); }
+    .m-fill-sage  { height: 100%; border-radius: 999px; background: var(--sage); }
+    .m-fill-gold  { height: 100%; border-radius: 999px; background: var(--gold); }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .info-card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .info-card h4 {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .info-card p, .info-card li { font-size: 0.93rem; color: var(--ink-soft); }
+    .info-card ul { padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+
+    /* Locked VIP Block */
+    .vip-block {
+      position: relative;
+      border-radius: 20px;
+      border: 1.5px solid rgba(184, 138, 68, 0.35);
+      background: #FFFFFF;
+      padding: 24px;
+      overflow: hidden;
+    }
+    .vip-block-inner.is-locked {
+      filter: blur(5.5px);
+      user-select: none;
+      pointer-events: none;
+      opacity: 0.62;
+    }
+    .vip-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      background: linear-gradient(180deg, rgba(248,244,236,0.35) 0%, rgba(248,244,236,0.92) 70%);
+      gap: 10px;
+    }
+    .lock-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--gold-light);
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+      border: 2px solid var(--gold-light);
+    }
+    .vip-overlay h4 { font-family: var(--serif); font-size: 1.55rem; color: var(--ink); line-height: 1.1; }
+    .vip-overlay p { font-size: 0.88rem; color: var(--ink-soft); max-width: 420px; }
+
+    /* Result Actions */
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 6px;
+    }
+
+    /* Natal Chart Layout */
+    .natal-grid {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .wheel-box {
+      background: var(--ink);
+      border-radius: 22px;
+      padding: 18px;
+      text-align: center;
+      color: #F8F4EC;
+    }
+    .wheel-box svg { width: 100%; height: auto; max-width: 320px; display: block; margin: 0 auto; }
+    .placements-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .placement-card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+    .placement-card .ptag { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+    .placement-card .pname { font-family: var(--serif); font-size: 1.5rem; font-weight: 700; line-height: 1.15; margin: 3px 0; }
+    .placement-card .pdesc { font-size: 0.82rem; color: var(--ink-soft); }
+
+    /* Signs Selector Chips */
+    .signs-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .sign-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      border-radius: 14px;
+      padding: 10px 6px;
+      text-align: center;
+      cursor: pointer;
+      font-family: var(--sans);
+      transition: all 0.15s ease;
+    }
+    .sign-chip .sym { font-size: 1.25rem; display: block; line-height: 1.1; }
+    .sign-chip .nm { font-size: 0.76rem; font-weight: 700; color: var(--ink); display: block; margin-top: 2px; }
+    .sign-chip:hover { border-color: var(--gold); background: #FFFFFF; }
+    .sign-chip.active { background: var(--ink); color: #F8F4EC; border-color: var(--ink); }
+    .sign-chip.active .nm { color: var(--gold-light); }
+
+    /* Oracle Quote Card (Co-Star vibe) */
+    .oracle-card {
+      background: var(--ink);
+      color: #F8F4EC;
+      border-radius: 22px;
+      padding: 36px 28px;
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    .oracle-card .o-date { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 14px; }
+    .oracle-card blockquote {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+      font-style: italic;
+      line-height: 1.22;
+      max-width: 720px;
+      margin: 0 auto 14px;
+    }
+
+    /* Timeline 2027 */
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .cal-item {
+      background: var(--gold-bg);
+      border: 1px solid rgba(184, 138, 68, 0.28);
+      border-radius: 16px;
+      padding: 15px;
+    }
+    .cal-item .cdates { font-size: 0.75rem; font-weight: 800; color: var(--gold); text-transform: uppercase; letter-spacing: 0.06em; }
+    .cal-item .ctitle { font-weight: 800; font-size: 0.94rem; margin: 4px 0; }
+    .cal-item .ctip { font-size: 0.83rem; color: var(--ink-soft); }
+    .months-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .month-card {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 0.83rem;
+      color: var(--ink-soft);
+    }
+    .month-card strong { display: block; color: var(--ink); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 3px; }
+
+    /* Final Editorial Offer CTA */
+    .offer-band {
+      background: var(--ink);
+      color: #F8F4EC;
+      border-radius: 28px;
+      padding: 46px 36px;
+      margin: 18px 0 44px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 30px;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+    }
+    .offer-band h2 { font-family: var(--serif); font-size: clamp(2rem, 3.6vw, 2.75rem); line-height: 1.06; margin: 10px 0 12px; }
+    .offer-band p { color: #D4CEC2; margin-bottom: 18px; }
+    .offer-list { list-style: none; display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+    .offer-list li { display: flex; gap: 10px; font-size: 0.94rem; }
+    .offer-list li span.ok { color: var(--gold-light); font-weight: 800; }
+    .price-box {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(226, 193, 130, 0.35);
+      border-radius: 22px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .price-old { text-decoration: line-through; opacity: 0.6; font-size: 0.95rem; }
+    .price-now { font-family: var(--serif); font-size: 3.6rem; font-weight: 700; color: var(--gold-light); line-height: 1.02; margin: 4px 0; }
+    .price-sub { font-size: 0.82rem; color: #D4CEC2; margin-bottom: 18px; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(20, 22, 31, 0.68);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      max-width: 500px;
+      width: 100%;
+      padding: 28px;
+      position: relative;
+      max-height: 92vh;
+      overflow-y: auto;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .modal-card h3 { font-family: var(--serif); font-size: 1.9rem; line-height: 1.1; margin-bottom: 8px; }
+    .code-row { display: flex; gap: 8px; margin-top: 12px; }
+    .code-row input {
+      flex: 1;
+      padding: 10px 12px;
+      border: 1.5px solid var(--line);
+      border-radius: 10px;
+      font-family: var(--sans);
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .saved-list { display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+    .saved-item {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 42px;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      text-align: center;
+    }
+    .footer p + p { margin-top: 8px; }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink);
+      color: #F8F4EC;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 200;
+      border: 1px solid rgba(226, 193, 130, 0.35);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* v2: Moon Phases, Numerology & VIP AI Chat */
+    .moon-duo {
+      background: var(--ink);
+      color: #F8F4EC;
+      border-radius: 22px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 130px 1fr;
+      gap: 18px;
+      align-items: center;
+      text-align: center;
+    }
+    .moon-card-inner { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+    .moon-svg { width: 126px; height: 126px; display: block; filter: drop-shadow(0 0 18px rgba(226,193,130,0.22)); }
+    .moon-phase-name { font-family: var(--serif); font-size: 1.5rem; font-weight: 700; color: var(--gold-light); line-height: 1.1; }
+    .moon-sub { font-size: 0.82rem; color: #D4CEC2; max-width: 260px; }
+    .moon-center-score {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      border: 2px solid var(--gold-light); border-radius: 50%;
+      width: 118px; height: 118px; margin: 0 auto;
+      background: rgba(184,138,68,0.12);
+    }
+    .moon-center-score .mnum { font-family: var(--serif); font-size: 2.3rem; font-weight: 700; color: var(--gold-light); line-height: 1; }
+    .moon-center-score .mlbl { font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: #EAE3D5; margin-top: 3px; }
+    .num-badge-big {
+      display: inline-grid; place-items: center;
+      width: 66px; height: 66px; border-radius: 50%;
+      background: var(--ink); color: var(--gold-light);
+      font-family: var(--serif); font-size: 2.2rem; font-weight: 700;
+      border: 2px solid var(--gold); flex-shrink: 0;
+    }
+    .num-head-row { display: flex; gap: 16px; align-items: center; margin-bottom: 12px; }
+
+    /* VIP Members Hub + AI Chat */
+    .vip-downloads {
+      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px; margin-bottom: 22px;
+    }
+    .vip-dl-card {
+      background: var(--bg); border: 1px solid var(--line); border-radius: 16px;
+      padding: 14px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .vip-dl-card .vtag { font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); }
+    .vip-dl-card strong { font-family: var(--serif); font-size: 1.18rem; line-height: 1.15; }
+    .vip-dl-card span { font-size: 0.78rem; color: var(--ink-muted); }
+    .chat-shell {
+      border: 1.5px solid rgba(184,138,68,0.34);
+      border-radius: 22px;
+      overflow: hidden;
+      background: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+    .chat-head {
+      background: var(--ink); color: #F8F4EC;
+      padding: 16px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .chat-head-info { display: flex; align-items: center; gap: 12px; }
+    .chat-head-info img { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid var(--gold-light); }
+    .chat-head-title { font-family: var(--serif); font-size: 1.35rem; font-weight: 700; line-height: 1.05; }
+    .chat-head-sub { font-size: 0.76rem; color: var(--gold-light); }
+    .chat-quota {
+      font-size: 0.76rem; font-weight: 700;
+      background: rgba(226,193,130,0.16); border: 1px solid rgba(226,193,130,0.35);
+      color: var(--gold-light); padding: 5px 12px; border-radius: 999px;
+    }
+    .chat-ctx-bar {
+      background: var(--gold-bg); border-bottom: 1px solid var(--line);
+      padding: 9px 18px; font-size: 0.78rem; color: var(--ink-soft);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+    }
+    .chat-messages {
+      height: 360px; overflow-y: auto; padding: 18px;
+      display: flex; flex-direction: column; gap: 12px; background: #FAF7F1;
+    }
+    .cmsg {
+      max-width: 82%; padding: 12px 16px; border-radius: 16px;
+      font-size: 0.91rem; line-height: 1.48; white-space: pre-wrap;
+    }
+    .cmsg-bot {
+      align-self: flex-start; background: #FFFFFF;
+      border: 1px solid var(--line); border-bottom-left-radius: 4px; color: var(--ink);
+    }
+    .cmsg-user {
+      align-self: flex-end; background: var(--ink);
+      color: #F8F4EC; border-bottom-right-radius: 4px;
+    }
+    .chat-chips {
+      display: flex; gap: 8px; flex-wrap: wrap;
+      padding: 10px 18px; border-top: 1px solid var(--line); background: #FFFFFF;
+    }
+    .chat-chip {
+      border: 1px solid rgba(184,138,68,0.36); background: var(--gold-bg);
+      color: #7D5B20; border-radius: 999px; padding: 6px 12px;
+      font-size: 0.76rem; font-weight: 700; cursor: pointer; font-family: var(--sans);
+    }
+    .chat-chip:hover { background: #F4E8CE; }
+    .chat-form {
+      display: flex; gap: 10px; padding: 12px 16px;
+      border-top: 1px solid var(--line); background: #FFFFFF;
+    }
+    .chat-form input {
+      flex: 1; padding: 12px 14px; border-radius: 12px;
+      border: 1.5px solid rgba(20,22,31,0.16); font-family: var(--sans); font-size: 0.92rem;
+    }
+    .chat-form input:focus { outline: none; border-color: var(--gold); }
+    .chat-privacy {
+      padding: 0 18px 10px; font-size: 0.72rem; color: var(--ink-muted); background: #FFFFFF;
+    }
+
+    @media (max-width: 900px) {
+      .moon-duo { grid-template-columns: 1fr; }
+      .vip-downloads { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .vip-downloads { grid-template-columns: 1fr; }
+      .cmsg { max-width: 92%; }
+    }
+
+    @media (max-width: 900px) {
+      .form-grid, .info-grid, .natal-grid, .offer-band, .score-hero { grid-template-columns: 1fr; }
+      .form-grid-3, .cal-grid, .months-grid { grid-template-columns: 1fr; }
+      .signs-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .metric-bars { grid-template-columns: 1fr; }
+      .panel { padding: 22px 18px; }
+      .offer-band { padding: 32px 22px; }
+    }
+    @media (max-width: 560px) {
+      .topbar-inner { gap: 8px; padding: 9px 0; }
+      .brand-name { font-size: 1.18rem; }
+      .brand img { width: 32px; height: 32px; }
+      .nav-actions { gap: 4px; flex-wrap: nowrap; }
+      .link-btn { font-size: 0.72rem; padding: 4px 5px; white-space: nowrap; }
+      #headerMemberBtn { display: none; }
+      #headerCtaBtn { font-size: 0.74rem; padding: 7px 11px; white-space: nowrap; }
+      .signs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .placements-grid { grid-template-columns: 1fr; }
+      .tabs-bar { border-radius: 18px; }
+      .tab-btn { font-size: 0.78rem; padding: 8px 12px; }
+      .brand-sub { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Offer Strip -->
+  <div class="promo-strip" id="promoStrip">
+    <div class="container promo-inner">
+      <span><strong>Lançamento 2027:</strong> Libere as 144 análises de Sinastria + Radar Pós-Término + 134 págs em PDF — de R$ 67,00 por <strong>R$ 19,90</strong></span>
+      <button type="button" class="promo-btn" id="promoUnlockBtn">Ver Oferta</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#inicio" id="brandTop">
+        <img src="img/logo.png" alt="Vínculo Astral" />
+        <div>
+          <span class="brand-name">Vínculo Astral</span>
+          <span class="brand-sub">Astrologia Afetiva</span>
+        </div>
+      </a>
+      <nav class="nav-actions" aria-label="Menu principal">
+        <button type="button" class="link-btn" id="openSavedBtn">Meus Mapas<span class="badge-count" id="savedBadge"></span></button>
+        <button type="button" class="link-btn" id="headerMemberBtn">Já sou cliente</button>
+        <button type="button" class="btn btn-gold btn-sm" id="headerCtaBtn">Dossiê R$ 19,90</button>
+        <span class="vip-pill hidden" id="vipBadge">Acesso Total VIP</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="inicio">
+    <section class="hero">
+      <span class="eyebrow">Cálculo real • Sem cadastro • 100% sem anúncios</span>
+      <h1>Entenda o vínculo entre vocês — antes, durante e depois do término.</h1>
+      <p>Calcule Sol, Lua, Ascendente, Vênus e Marte direto no navegador, teste 144 combinações amorosas e receba um diagnóstico direto sobre separação e 2027.</p>
+
+      <div class="tabs-bar" role="tablist" aria-label="Ferramentas do Vínculo Astral">
+        <button type="button" class="tab-btn active" data-tab="sinastria">Compatibilidade (144)</button>
+        <button type="button" class="tab-btn" data-tab="separacao">Radar Pós-Término</button>
+        <button type="button" class="tab-btn" data-tab="mapa">Mapa Astral</button>
+        <button type="button" class="tab-btn" data-tab="ano2027">Previsões 2027</button>
+        <button type="button" class="tab-btn" data-tab="luanum">Lua &amp; Numerologia</button>
+        <button type="button" class="tab-btn" data-tab="oraculo">Oráculo</button>
+        <button type="button" class="tab-btn" data-tab="areavip">Área VIP • IA</button>
+      </div>
+    </section>
+
+    <!-- TAB 1: SINASTRIA & COMPATIBILIDADE -->
+    <section class="panel" id="tab-sinastria">
+      <div class="panel-head">
+        <div>
+          <h2>Calculadora de Sinastria &amp; Compatibilidade</h2>
+          <p>Insira as datas de nascimento para calcular o índice real de química, comunicação, estabilidade e a leitura do vínculo.</p>
+        </div>
+      </div>
+
+      <form id="synastryForm">
+        <div class="form-grid">
+          <div class="person-box">
+            <div class="person-box-title">Pessoa 1 (Você)</div>
+            <div class="field">
+              <label for="sNameA">Primeiro nome (opcional)</label>
+              <input id="sNameA" type="text" placeholder="Ex.: Camila" value="Camila" />
+            </div>
+            <div class="field">
+              <label for="sDateA">Data de nascimento</label>
+              <input id="sDateA" type="date" value="1996-08-15" required />
+            </div>
+          </div>
+          <div class="person-box">
+            <div class="person-box-title">Pessoa 2 (Crush, Parceiro(a) ou Ex)</div>
+            <div class="field">
+              <label for="sNameB">Primeiro nome (opcional)</label>
+              <input id="sNameB" type="text" placeholder="Ex.: Rafael" value="Rafael" />
+            </div>
+            <div class="field">
+              <label for="sDateB">Data de nascimento</label>
+              <input id="sDateB" type="date" value="1995-11-04" required />
+            </div>
+          </div>
+        </div>
+        <div class="form-footer">
+          <div class="field" style="min-width:240px;">
+            <label for="sBond">Tipo de vínculo</label>
+            <select id="sBond">
+              <option value="Namoro / Relacionamento">Namoro / Relacionamento</option>
+              <option value="Crush / Início">Crush / Começando a conversar</option>
+              <option value="Ex / Reaproximação">Ex / Separados</option>
+              <option value="Casamento / Longo prazo">Casamento / Longo prazo</option>
+              <option value="Amizade">Amizade</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Calcular Compatibilidade →</button>
+        </div>
+      </form>
+
+      <div id="synastryLoader" class="calc-loader hidden">
+        <div class="orbit-spinner"></div>
+        <p id="synastryLoaderText">Alinhando Sol, Lua, Vênus e Marte...</p>
+      </div>
+      <div id="synastryResult" class="result-wrap hidden"></div>
+    </section>
+
+    <!-- TAB 2: RADAR DE SEPARAÇÃO & PÓS-TÉRMINO -->
+    <section class="panel hidden" id="tab-separacao">
+      <div class="panel-head">
+        <div>
+          <h2>Radar de Separação, Crise &amp; Pós-Término</h2>
+          <p>Entenda como o signo do(a) ex ou parceiro(a) processa o fim, equilibra orgulho × saudade e qual atitude evita afastamento definitivo.</p>
+        </div>
+      </div>
+
+      <div class="form-grid-3">
+        <div class="field">
+          <label for="bSignEx">Signo do(a) ex ou parceiro(a)</label>
+          <select id="bSignEx"></select>
+        </div>
+        <div class="field">
+          <label for="bSignMe">Seu signo</label>
+          <select id="bSignMe"></select>
+        </div>
+        <div class="field">
+          <label for="bMoment">Momento atual</label>
+          <select id="bMoment">
+            <option value="Acabou de terminar">Acabou de terminar</option>
+            <option value="Silêncio total / afastamento">Silêncio total / afastamento</option>
+            <option value="Em crise / brigas">Em crise / brigas constantes</option>
+            <option value="Pensando em voltar">Pensando em voltar</option>
+            <option value="Quero superar e fechar ciclo">Quero superar e fechar ciclo</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-footer" style="justify-content:flex-end;">
+        <button type="button" class="btn btn-primary btn-lg" id="calcBreakupBtn">Analisar Pós-Término →</button>
+      </div>
+      <div id="breakupResult" class="result-wrap hidden"></div>
+    </section>
+
+    <!-- TAB 3: MAPA ASTRAL COMPLETO -->
+    <section class="panel hidden" id="tab-mapa">
+      <div class="panel-head">
+        <div>
+          <h2>Mapa Astral &amp; Perfil Afetivo (Real)</h2>
+          <p>Cálculo astronômico direto no navegador: Sol, Lua, Vênus, Marte, balanço de elementos e Ascendente (se informar a hora).</p>
+        </div>
+      </div>
+
+      <form id="natalForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="nName">Seu primeiro nome</label>
+            <input id="nName" type="text" placeholder="Ex.: Marina" value="Marina" />
+          </div>
+          <div class="field">
+            <label for="nDate">Data de nascimento</label>
+            <input id="nDate" type="date" value="1997-03-10" required />
+          </div>
+          <div class="field">
+            <label for="nTime">Hora de nascimento (opcional para Ascendente)</label>
+            <input id="nTime" type="time" value="14:30" />
+            <label class="check-inline" style="margin-top:4px;">
+              <input type="checkbox" id="nNoTime" /> Não sei o horário exato
+            </label>
+          </div>
+          <div class="field">
+            <label for="nCity">Capital de nascimento (BR)</label>
+            <select id="nCity"></select>
+          </div>
+        </div>
+        <div class="form-footer" style="justify-content:flex-end;">
+          <button type="submit" class="btn btn-primary btn-lg">Gerar Meu Mapa Grátis →</button>
+        </div>
+      </form>
+
+      <div id="natalResult" class="result-wrap hidden"></div>
+    </section>
+
+    <!-- TAB 4: PREVISÕES & CALENDÁRIO 2027 -->
+    <section class="panel hidden" id="tab-ano2027">
+      <div class="panel-head">
+        <div>
+          <h2>Previsões &amp; Calendário Astrológico 2027</h2>
+          <p>Datas reais de Mercúrio Retrógrado e Eclipses de 2027 + guia prático de amor, dinheiro e alertas para cada signo.</p>
+        </div>
+      </div>
+
+      <div class="cal-grid" id="retroGrid2027"></div>
+      <h3 class="serif" style="font-size:1.55rem;margin:20px 0 10px;">Escolha seu signo para 2027:</h3>
+      <div class="signs-grid" id="signs2027Grid"></div>
+      <div id="forecast2027Result" class="result-wrap"></div>
+    </section>
+
+    <!-- TAB 5: LUA & NUMEROLOGIA -->
+    <section class="panel hidden" id="tab-luanum">
+      <div class="panel-head">
+        <div>
+          <h2>Fase da Lua do Casal, Numerologia &amp; Signo Chinês</h2>
+          <p>Descubra a fase exata da Lua em que cada um nasceu (febre viral para Stories), seu Caminho de Vida, Ano Pessoal 2027 e animal do Zodíaco Chinês.</p>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <div class="person-box">
+          <div class="person-box-title">Sua Data (Pessoa 1)</div>
+          <div class="field">
+            <label for="lnDateA">Data de nascimento</label>
+            <input id="lnDateA" type="date" value="1996-08-15" />
+          </div>
+        </div>
+        <div class="person-box">
+          <div class="person-box-title">Data de Outra Pessoa (Opcional)</div>
+          <div class="field">
+            <label for="lnDateB">Data de nascimento</label>
+            <input id="lnDateB" type="date" value="1995-11-04" />
+          </div>
+        </div>
+      </div>
+      <div class="form-footer" style="justify-content:flex-end;">
+        <button type="button" class="btn btn-primary btn-lg" id="calcLuaNumBtn">Calcular Luas &amp; Numerologia →</button>
+      </div>
+      <div id="luaNumResult" class="result-wrap"></div>
+    </section>
+
+    <!-- TAB 6: ÁREA VIP & CONSULTOR ASTRAL IA -->
+    <section class="panel hidden" id="tab-areavip">
+      <div class="panel-head">
+        <div>
+          <h2>Área de Membros VIP &amp; Consultor Astral IA</h2>
+          <p>Seus materiais da coleção em um só lugar + um assistente de IA treinado em astrologia afetiva, pós-término, numerologia e 2027 que já lê o seu mapa.</p>
+        </div>
+      </div>
+      <div id="vipAreaContent"></div>
+    </section>
+
+    <!-- TAB 5: ORÁCULO DO DIA -->
+    <section class="panel hidden" id="tab-oraculo">
+      <div class="panel-head">
+        <div>
+          <h2>Oráculo do Dia</h2>
+          <p>Uma reflexão direta por dia para clareza emocional e decisões sem pressa — estilo minimalista para salvar ou compartilhar.</p>
+        </div>
+      </div>
+      <div class="signs-grid" id="signsOracleGrid"></div>
+      <div class="oracle-card">
+        <div class="o-date" id="oracleDateLabel"></div>
+        <blockquote id="oracleQuote"></blockquote>
+        <div id="oracleSignMeta" style="color:var(--gold-light);font-size:0.86rem;font-weight:700;"></div>
+      </div>
+      <div style="text-align:center;">
+        <button type="button" class="btn btn-outline" id="downloadOracleBtn">Baixar Card do Oráculo (Stories)</button>
+      </div>
+    </section>
+
+    <!-- FINAL OFFER BAND -->
+    <section class="offer-band" id="oferta">
+      <div>
+        <span class="eyebrow" style="background:rgba(226,193,130,0.14);border-color:rgba(226,193,130,0.35);">Coleção Completa • Pagamento Único</span>
+        <h2>Desbloqueie as 144 análises + 3 Dossiês Editoriais em PDF.</h2>
+        <p>Sem assinatura mensal e sem pegadinha. Você paga uma única vez e recebe acesso imediato ao site VIP e aos arquivos A4 prontos para ler no celular ou imprimir.</p>
+        <ul class="offer-list">
+          <li><span class="ok">✓</span><span><strong>Dossiê de Compatibilidade (54 págs):</strong> matriz 12×12 + guia profundo de amor, atritos e conquista por signo.</span></li>
+          <li><span class="ok">✓</span><span><strong>Guia da Separação &amp; Pós-Término (36 págs):</strong> sinais de volta, o que nunca enviar e roteiro de cura.</span></li>
+          <li><span class="ok">✓</span><span><strong>Almanaque 2027 + Diário Lunar (32 págs)</strong> e <strong>Acesso VIP Total</strong> no portal interativo.</span></li>
+        </ul>
+        <button type="button" class="btn btn-gold btn-lg" id="offerBandCtaBtn">Quero o Acesso Completo — R$ 19,90</button>
+      </div>
+      <div class="price-box">
+        <div class="price-old">De R$ 67,00</div>
+        <div class="price-now">R$ 19,90</div>
+        <div class="price-sub">Pagamento único • Sem renovação automática<br>Acesso imediato • Garantia de 7 dias</div>
+        <a class="btn btn-gold btn-lg" style="width:100%;" id="offerCheckoutLink" href="#oferta">Liberar Agora →</a>
+        <div style="margin-top:12px;">
+          <button type="button" class="link-btn" style="color:var(--gold-light);" id="offerMemberBtn">Já comprei? Inserir código VIP</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p><strong>Vínculo Astral</strong> — Astrologia Afetiva, Autoconhecimento &amp; Relacionamentos • 100% Sem Anúncios</p>
+    <p>Aviso importante: este portal e seus materiais digitais têm caráter educativo, reflexivo e de entretenimento. Não substituem acompanhamento psicológico, médico, jurídico ou financeiro.</p>
+    <p id="footerSupportLine">Suporte: disponível diretamente na Área de Membros</p>
+  </footer>
+
+  <!-- Unlock / VIP Modal -->
+  <div class="modal-backdrop" id="unlockModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeUnlockBtn" aria-label="Fechar">✕</button>
+      <span class="eyebrow" style="margin-bottom:10px;">Acesso Total VIP</span>
+      <h3 id="unlockTitle">Desbloqueie sua Leitura Completa</h3>
+      <p style="font-size:0.9rem;color:var(--ink-soft);margin-bottom:16px;" id="unlockDesc">
+        Acesso vitalício a todas as 144 sinastrias, 12 radares de pós-término, previsão mês a mês de 2027 e os PDFs editoriais A4.
+      </p>
+      <ul class="offer-list" style="color:var(--ink);margin-bottom:18px;">
+        <li><span class="ok">✓</span><span>Dossiê de Compatibilidade (54 págs PDF)</span></li>
+        <li><span class="ok">✓</span><span>Guia de Separação &amp; Pós-Término (36 págs PDF)</span></li>
+        <li><span class="ok">✓</span><span>Acesso VIP completo aqui no portal (sem cadeados)</span></li>
+      </ul>
+      <a class="btn btn-gold btn-lg" style="width:100%;" id="modalCheckoutBtn" href="#oferta">Liberar Agora por R$ 19,90 →</a>
+      <div style="border-top:1px solid var(--line);margin-top:18px;padding-top:14px;">
+        <div style="font-size:0.82rem;font-weight:700;color:var(--ink-soft);">Já comprou? Digite seu código VIP:</div>
+        <form class="code-row" id="vipForm">
+          <input type="text" id="vipInput" placeholder="EX.: VA2027VIP" autocomplete="off" />
+          <button type="submit" class="btn btn-primary btn-sm">Liberar</button>
+        </form>
+        <div id="vipError" style="color:var(--terra);font-size:0.8rem;margin-top:6px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Maps Modal -->
+  <div class="modal-backdrop" id="savedModal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeSavedBtn" aria-label="Fechar">✕</button>
+      <h3>Meus Mapas Salvos</h3>
+      <p style="font-size:0.88rem;color:var(--ink-soft);">Salvos localmente no seu aparelho (até 12 leituras) sem precisar de cadastro.</p>
+      <div class="saved-list" id="savedListContainer"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    // === EASY CONFIG (swap checkoutUrl & supportEmail when ready!) ===
+    const CONFIG = {
+      brandName: 'Vínculo Astral',
+      vipCode: 'VA2027VIP',
+      vipStorageKey: 'va_vip_2027_v1',
+      savedStorageKey: 'va_saved_maps_v1',
+      chatQuotaKey: 'va_chat_quota_v1',
+      chatDailyLimit: 15,
+      chatApiUrl: '/api/chat',
+      checkoutUrl: '', // Paste Kiwify checkout URL here once created
+      supportEmail: 'salvador.felipee6@gmail.com',
+      domainDisplay: 'vinculoastral.pages.dev',
+      pdfLinks: {
+        amostra: '',
+        compat: '',
+        separacao: '',
+        almanaque: ''
+      }
+    };
+
+    const DATA = {"elements": {"Fogo": {"color": "#B5584A", "bg": "#FBF0EE", "short": "Instinto, paixão, iniciativa e verdade imediata.", "love": "Ama com calor, presença e movimento. Precisa sentir admiração mútua e espaço para existir com autenticidade.", "breakup": "Reage no calor do momento, com orgulho alto e necessidade de retomar o controle da própria energia. Costuma tentar parecer forte antes mesmo de digerir o fim.", "error": "Cobrar frieza ou tentar prender pelo ciúme: Fogo recua diante de jogos lentos.", "heal": "Canalize a energia em movimento físico, novos projetos e conversas francas — guardar mágoa sem falar adoece esse elemento."}, "Terra": {"color": "#4E6A58", "bg": "#EFF5F1", "short": "Constância, segurança, lealdade e gesto concreto.", "love": "Demonstra afeto na prática: tempo dedicado, previsibilidade, cuidado com a rotina e compromisso real.", "breakup": "Segura a relação muito além da conta antes de aceitar o fim. Quando finalmente conclui que não há base, o corte tende a ser racional, silencioso e definitivo.", "error": "Fazer promessas vazias sem mudança prática: Terra confia no que se repete, não no que se diz.", "heal": "Retome pequenos rituais físicos de estabilidade: sono, casa organizada, finanças em ordem e rotina previsível."}, "Ar": {"color": "#3C6278", "bg": "#EDF3F7", "short": "Conversa, leveza, curiosidade mental e liberdade.", "love": "Se apaixona primeiro pela mente. Sem diálogo verdadeiro e admiração intelectual, até a química física esfria.", "breakup": "Processa a separação racionalizando: quer entender os porquês, conversa com amigos, analisa cada frase. Por fora pode parecer distante enquanto a cabeça não desliga.", "error": "Fazer pressão emocional silenciosa ou negar diálogo claro: o Ar se sufoca no não dito.", "heal": "Escreva para esvaziar o loop mental, converse com pessoas lúcidas e reduza o hábito de revisar mensagens antigas."}, "Água": {"color": "#5B5478", "bg": "#F2F0F7", "short": "Profundidade emocional, intuição, memória e entrega.", "love": "Ama por inteiro e lê entrelinhas que ninguém mais percebe. Valoriza reciprocidade emocional e lealdade afetiva.", "breakup": "Vive o luto em camadas profundas. A memória afetiva é muito nítida — músicas, lugares e cheiros trazem tudo de volta. Costuma oscilar entre saudade e defesa.", "error": "Minimizar o que foi sentido ('foi só bobeira'): Água precisa de validação emocional para virar a página.", "heal": "Dê nome exato ao que doeu, estabeleça limites claros com lembranças e transforme sensibilidade em cuidado consigo."}}, "signs": [{"id": 0, "slug": "aries", "name": "Áries", "symbol": "♈︎", "dates": "21 mar – 19 abr", "element": "Fogo", "modality": "Cardinal", "ruler": "Marte", "opposite": 6, "keywords": ["Coragem", "Impulso", "Verdade", "Iniciativa"], "love_essence": "Áries ama de peito aberto e sem rodeios. Quando há interesse real, não deixa dúvida: puxa assunto, propõe encontro e demonstra entusiasmo visível. O desafio ariano está em sustentar a calma quando a fase inicial de adrenalina dá lugar à rotina.", "how_to_conquer": "Seja direto(a), traga novidade e mantenha vida própria. Áries respeita quem tem firmeza, bom humor e não entra em jogos de manipulação silenciosa.", "turns_off": "Indecisão eterna, cobranças passivo-agressivas, vitimismo e tentativa de controlar sua autonomia.", "venus_style": "Afeto direto, espontâneo e físico; prefere um convite de última hora cheio de energia a declarações ensaiadas.", "mars_style": "Reage rápido ao atrito, mas perdoa com a mesma velocidade quando o assunto é resolvido às claras.", "best_matches": [4, 8, 6, 2], "challenge_matches": [3, 9, 1], "living_guide": "Combine acordos simples e objetivos. Em discussões, respire 15 minutos antes de responder: Áries esquece a briga rápido quando sente respeito.", "shadow_pattern": "Confundir intensidade com conexão verdadeira e sair de relações boas por tédio antes de aprofundar.", "career_2027": "Ano de coragem calculada: projetos próprios, liderança e cortes de compromissos que sugam energia sem retorno.", "breakup": {"pride": 92, "nostalgia": 62, "return_chance": 58, "first_7_days": "Nos primeiros dias após o término, Áries tende a agir rápido: muda foto, sai com amigos, treina pesado ou responde com firmeza seca. Isso não significa ausência de dor — é o jeito ariano de não se sentir impotente diante da perda.", "pride_vs_nostalgia": "O orgulho fala muito mais alto na primeira semana. Quando a poeira baixa (entre o 15º e o 30º dia), a saudade costuma aparecer de forma súbita, especialmente se houve química forte e respeito na despedida.", "signs_return": "Volta a reagir a stories neutros, puxa assunto usando uma desculpa prática boba ou aparece demonstrando que mudou uma atitude concreta.", "signs_closed": "Para de responder definitivamente, evita qualquer ponto em comum e já redireciona energia para um novo ciclo ou trabalho.", "never_text": "Nunca mande textão culpando ou implorando por 'mais uma chance'. Pressão ativa imediatamente o modo defesa de Áries.", "mature_texts": ["Respeito o espaço que você pediu. Fico com as coisas boas que vivemos e desejo que você esteja bem.", "Pensei no que conversamos com calma. Reconheço minha parte na pressa daquele dia — sem cobrança, só queria deixar claro.", "Vi [referência leve e real] e lembrei de você. Espero que a sua semana esteja tranquila."], "closure_tip": "Se decidir encerrar de vez, faça uma despedida curta e honesta. Sem pontas soltas, Áries e você seguem mais leves."}, "forecast_2027": {"theme": "Maturidade na iniciativa: escolher batalhas que constroem futuro.", "best_quarter": "2º Trimestre (abr–jun)", "main_alert": "Evite decisões amorosas ou financeiras definitivas entre fev/mar e out/nov.", "love": "2027 pede menos pressa e mais escuta. Para solteiros, conexões mais maduras surgem em ambientes de ação (esporte, cursos, viagens curtas). Para casais, projetos concretos juntos renovam o fogo.", "money": "Bom ano para aumentar renda com habilidade prática e posicionamento firme, desde que você revise contratos e reserve caixa antes de dar passos maiores.", "months": ["Janeiro pede organização de metas antes de acelerar.", "Fevereiro traz revisões em conversas antigas — ouça antes de rebater.", "Março favorece encerrar pendências e recuperar foco.", "Abril é mês-chave para iniciativa pessoal e novos começos.", "Maio estabiliza finanças e pede constância no afeto.", "Junho favorece encontros leves, mas atenção a ruídos no fim do mês.", "Julho pede calma com família e descanso real.", "Agosto aquece romance, autoestima e criatividade.", "Setembro pede rotina limpa e revisão de gastos.", "Outubro exige diplomacia em parcerias e vínculos.", "Novembro convida a conversar sobre expectativas reais.", "Dezembro fecha o ano com sensação clara de evolução pessoal."]}}, {"id": 1, "slug": "touro", "name": "Touro", "symbol": "♉︎", "dates": "20 abr – 20 mai", "element": "Terra", "modality": "Fixo", "ruler": "Vênus", "opposite": 7, "keywords": ["Constância", "Prazer", "Lealdade", "Segurança"], "love_essence": "Touro demora para abrir a porta, mas quando escolhe alguém, constrói raízes de verdade. Valoriza presença física, boa comida, carinho consistente e paz doméstica. Não gosta de montanha-russa emocional.", "how_to_conquer": "Cumpra o que promete, demonstre afeto no tempo certo e crie experiências sensoriais simples — um jantar calmo vale mais que mil palavras exageradas.", "turns_off": "Instabilidade constante, futilidade, pressa para forçar decisões, grosseria e quebra de confiança.", "venus_style": "Sensual, calmo, fiel e protetor; ama pelo toque, pelo conforto e pelo cuidado repetido.", "mars_style": "Evita brigar por bobagem, mas quando o limite é ultrapassado, a postura é firme e difícil de reverter.", "best_matches": [5, 9, 7, 3], "challenge_matches": [4, 10, 0], "living_guide": "Dê previsibilidade em assuntos de dinheiro e agenda. Touro floresce quando sente chão firme para relaxar.", "shadow_pattern": "Permanecer em vínculos já esgotados por medo da mudança ou confundir posse com cuidado.", "career_2027": "Consolidação financeira, aumento de valor percebido no trabalho e desapego de gastos por ansiedade.", "breakup": {"pride": 80, "nostalgia": 86, "return_chance": 52, "first_7_days": "Nos primeiros dias, Touro parece incrivelmente calmo por fora, mas absorve tudo no silêncio. Repassa o que foi construído, sente a ausência na rotina e evita expor vulnerabilidade.", "pride_vs_nostalgia": "A saudade taurina é muito forte porque o apego envolve cheiros, casa, hábitos e planos. Ainda assim, Touro só reconsidera se enxergar estabilidade real — não volta apenas por carência.", "signs_return": "Mantém contato calmo com temas práticos, demonstra lembrar de detalhes da sua rotina ou pergunta como você está com tom sereno.", "signs_closed": "Devolve objetos sem conversa longa, muda hábitos em comum e fecha a porta com educada frieza.", "never_text": "Nunca tente causar ciúme ou ameaçar 'seguir em frente logo'. Isso quebra definitivamente a confiança taurina.", "mature_texts": ["Quero agradecer pelo que construímos. Sem pressa e sem cobrança, respeito o seu tempo.", "Entendo que a nossa fase precisou de calma. Tenho refletido com serenidade sobre o que fez falta para nós dois.", "Ficou [item prático] aqui comigo — quando for tranquilo pra você, combinamos a entrega."], "closure_tip": "Touro precisa de tempo e paz para soltar. Não force respostas rápidas; reorganize seu próprio chão primeiro."}, "forecast_2027": {"theme": "Construir leveza sem abrir mão da segurança.", "best_quarter": "3º Trimestre (jul–set)", "main_alert": "Cuidado com teimosia silenciosa diante de mudanças inevitáveis entre mai e ago.", "love": "O ano favorece relações maduras e recomeços com pé no chão. Quem está em casal pode dar passos concretos (viagem planejada, moradia, finanças a dois).", "money": "Excelente ciclo para renegociar valores, poupar com método e transformar talento em renda recorrente.", "months": ["Janeiro pede planejamento realista de orçamento.", "Fevereiro favorece rever prioridades afetivas.", "Março traz clareza sobre amizades e apoios verdadeiros.", "Abril pede pausa estratégica e cuidado com o corpo.", "Maio ilumina seu ciclo pessoal — momento de renovação.", "Junho favorece ganhos e acordos simples.", "Julho movimenta conversas e pequenas viagens.", "Agosto pede acolhimento no lar e família.", "Setembro traz leveza no amor e prazer criativo.", "Outubro pede organização de agenda e saúde.", "Novembro exige escuta aberta em relacionamentos.", "Dezembro consolida paz e conquistas concretas."]}}, {"id": 2, "slug": "gemeos", "name": "Gêmeos", "symbol": "♊︎", "dates": "21 mai – 20 jun", "element": "Ar", "modality": "Mutável", "ruler": "Mercúrio", "opposite": 8, "keywords": ["Diálogo", "Leveza", "Curiosidade", "Versatilidade"], "love_essence": "Para Gêmeos, intimidade começa numa boa conversa às duas da manhã. Ama rir, trocar referências, aprender junto e sentir que a relação respira liberdade e movimento.", "how_to_conquer": "Estimule a mente, varie os programas e converse sem dramatizar pequenos ruídos. Mistério inteligente e humor afiado encantam Gêmeos rapidamente.", "turns_off": "Ciúme sufocante, rotina cinza sem conversa, respostas monossilábicas e cobrança de exclusividade emocional precoce.", "venus_style": "Afetuoso pela palavra, memes, áudios longos e curiosidade genuína sobre o que você pensa.", "mars_style": "Argumenta rápido; às vezes muda de ideia no meio do caminho enquanto processa o sentimento.", "best_matches": [6, 10, 8, 0], "challenge_matches": [5, 11, 7], "living_guide": "Quando algo incomodar, converse cedo e com leveza — problemas viram monstros apenas quando ficam presos no silêncio.", "shadow_pattern": "Usar humor ou distração para fugir de vulnerabilidades profundas e deixar vínculos indefinidos por tempo demais.", "career_2027": "Comunicação, vendas, ensino e projetos digitais ganham tração quando você escolhe foco em vez de fazer tudo ao mesmo tempo.", "breakup": {"pride": 70, "nostalgia": 74, "return_chance": 66, "first_7_days": "Gêmeos tende a conversar bastante com amigos, postar algo irônico ou manter a agenda cheia para não sentir o silêncio. Por dentro, a mente revisa cada diálogo buscando entender onde a conexão falhou.", "pride_vs_nostalgia": "Entre os signos de Ar, é um dos que mais sentem falta da troca cotidiana: piadas internas, áudios e companhia mental. A saudade surge em horários comuns do dia.", "signs_return": "Manda um meme, uma notícia ou pergunta aleatória 'só pra ver se você viu isso' — essa é a ponte clássica de Gêmeos.", "signs_closed": "As respostas ficam educadas porém curtas, sem perguntas de volta, e o assunto morre rápido.", "never_text": "Nunca mande mensagens longas cheias de cobrança ou teste de lealdade. Gêmeos recua diante de clima pesado.", "mature_texts": ["Confesso que senti falta da leveza das nossas conversas. Sem pressão nenhuma, espero que você esteja bem.", "Pensei com calma no que aconteceu. Talvez a gente tenha falado demais sem escutar de verdade — fico em paz com isso.", "Vi algo sobre [assunto em comum] e lembrei de você. Sucesso nesse projeto novo!"], "closure_tip": "Defina limites claros de contato se quiser superar. Meia-conversa mantém a mente geminiana (e a sua) presa no loop."}, "forecast_2027": {"theme": "Menos dispersão, mais presença real no que importa.", "best_quarter": "1º e 2º Trimestres (fev–jun)", "main_alert": "Durante Mercúrio Retrógrado (regente!), revise mensagens, contratos e expectativas antes de enviar.", "love": "2027 traz a chance de aprofundar conversas sem perder leveza. Para solteiros, conexões fortes nascem em grupos de interesse, cursos e redes.", "money": "Ótimo ciclo para monetizar comunicação e conhecimento prático, mantendo um controle mensal simples.", "months": ["Janeiro convida a simplificar compromissos.", "Fevereiro pede revisão calma em acordos e mensagens.", "Março acelera ideias e visibilidade profissional.", "Abril favorece conexões sociais novas e parcerias.", "Maio pede descanso mental e escolhas conscientes.", "Junho traz protagonismo e atenção — comunique com clareza.", "Julho pede pé no chão em gastos e finanças.", "Agosto favorece viagens curtas e estudos práticos.", "Setembro pede cuidado com a casa e conversas familiares.", "Outubro reativa romance, prazer e leveza.", "Novembro pede constância na rotina e saúde.", "Dezembro ilumina acordos e vínculos verdadeiros."]}}, {"id": 3, "slug": "cancer", "name": "Câncer", "symbol": "♋︎", "dates": "21 jun – 22 jul", "element": "Água", "modality": "Cardinal", "ruler": "Lua", "opposite": 9, "keywords": ["Cuidado", "Memória", "Pertencimento", "Intuição"], "love_essence": "Câncer ama construindo abrigo emocional. Percebe quando o seu tom de voz muda em dois segundos e guarda datas, histórias e gestos com carinho raro. Precisa sentir segurança para não se fechar na própria casca.", "how_to_conquer": "Ofereça consistência afetiva, interesse real pela história dela(e) e gestos de cuidado sinceros — nada seduz mais Câncer do que se sentir emocionalmente seguro(a).", "turns_off": "Frieza repentina, deboche com sentimentos, falta de reciprocidade e instabilidade de quem some e volta.", "venus_style": "Acolhedor, romântico, caseiro e leal; demonstra amor cuidando, lembrando e estando presente.", "mars_style": "Costuma recuar quando magoado em vez de gritar, mas guarda ressentimento se o tema nunca for acolhido.", "best_matches": [7, 11, 9, 1], "challenge_matches": [0, 6, 10], "living_guide": "Valide o sentimento antes de tentar resolver o problema logicamente. Um abraço sincero resolve metade da conversa.", "shadow_pattern": "Cuidar demais para ser indispensável e depois se ressentir em silêncio por não receber na mesma medida.", "career_2027": "Crescimento em projetos com propósito humano, autonomia emocional e limites firmes com família e trabalho.", "breakup": {"pride": 76, "nostalgia": 95, "return_chance": 72, "first_7_days": "Câncer sente o impacto imediatamente no corpo e na rotina. Alterna vontade de conversar e vontade de se esconder. É comum revisitar fotos, músicas e memórias marcantes do relacionamento.", "pride_vs_nostalgia": "A saudade canceriana é imensa e duradoura. O desafio é o medo de se ferir de novo: mesmo querendo voltar, pode erguer uma barreira protetora se não sentir arrependimento genuíno e segurança.", "signs_return": "Pergunta como você e sua família estão, demonstra cuidado sutil ou lembra de uma data importante entre vocês.", "signs_closed": "Para de compartilhar o que sente e responde com gentileza distante — a casca está fechada para proteção.", "never_text": "Nunca seja frio(a), sarcástico(a) ou diga que 'nada daquilo significou tanto'. Isso fere profundamente e trava qualquer retorno.", "mature_texts": ["Quero que você saiba que eu valorizei de verdade o nosso tempo juntos. Desejo paz e cuidado pra você.", "Reconheço que em alguns momentos não acolhi o que você sentia como merecia. Obrigado(a) por tudo que dividimos.", "Passando só pra saber se você está se cuidando bem essa semana. Sem pressão para responder."], "closure_tip": "Lembre-se: cuidar do outro não pode significar abandonar a si mesmo(a). Guarde as boas memórias sem idealizar o passado."}, "forecast_2027": {"theme": "Proteger o coração sem se fechar para a vida.", "best_quarter": "2º e 4º Trimestres", "main_alert": "Evite carregar problemas emocionais que não são seus em jun/jul.", "love": "Ano de cura afetiva e amadurecimento de vínculos. Relações baseadas em mão única perdem espaço para trocas equilibradas.", "money": "Bom ano para organizar reserva financeira e criar fontes de renda ligadas a cuidado, casa, educação ou atendimento.", "months": ["Janeiro foca em acordos afetivos e clareza em parcerias.", "Fevereiro pede soltar medos financeiros antigos.", "Março traz alívio e novas perspectivas.", "Abril favorece reconhecimento profissional.", "Maio fortalece amizades e projetos coletivos.", "Junho é mês de balanço emocional — respeite seu ritmo.", "Julho inaugura seu novo ciclo pessoal com mais coragem.", "Agosto favorece organização de renda e talentos.", "Setembro ativa conversas honestas e proximidade.", "Outubro convida a cuidar do lar e raízes.", "Novembro reacende romance, criatividade e alegria.", "Dezembro consolida hábitos mais saudáveis."]}}, {"id": 4, "slug": "leao", "name": "Leão", "symbol": "♌︎", "dates": "23 jul – 22 ago", "element": "Fogo", "modality": "Fixo", "ruler": "Sol", "opposite": 10, "keywords": ["Presença", "Generosidade", "Orgulho", "Lealdade"], "love_essence": "Leão ama como quem celebra a vida: generoso, protetor, presente e orgulhoso de quem escolhe ao lado. Precisa se sentir admirado(a) e priorizado(a) — não por vaidade vazia, mas porque entrega o próprio melhor.", "how_to_conquer": "Elogie com sinceridade (nunca bajule), demonstre orgulho da companhia dele(a) e traga calor real nos encontros.", "turns_off": "Indiferença, comparações com outras pessoas, exposição constrangedora em público e ingratidão.", "venus_style": "Generoso, romântico e expressivo; gosta de marcar momentos especiais e ser correspondido(a) à altura.", "mars_style": "Defende quem ama com garra. Em briga, se sente a honra ferida, fecha a postura até ouvir reconhecimento sincero.", "best_matches": [0, 8, 10, 2], "challenge_matches": [1, 7, 9], "living_guide": "Jamais critique Leão diante de terceiros. Em particular e com respeito, quase tudo se resolve com grande generosidade.", "shadow_pattern": "Confundir admiração externa com amor e ter dificuldade de pedir desculpas primeiro quando o orgulho aperta.", "career_2027": "Ano de protagonismo, visibilidade e liderança criativa — ótimo para lançar projetos autorais.", "breakup": {"pride": 96, "nostalgia": 78, "return_chance": 50, "first_7_days": "O orgulho leonino entra em cena imediatamente: mantém postura impecável em público, posta fotos bonitas e dificilmente manda a primeira mensagem de dor — mesmo sofrendo de verdade em privado.", "pride_vs_nostalgia": "Leão sente muita saudade de ser amado(a) de verdade, mas precisa preservar dignidade acima de tudo. Se houve falta de respeito ou traição de confiança, o retorno é raro.", "signs_return": "Aparece em ocasiões marcantes (aniversário, conquista sua) ou conversa com tom caloroso lembrando de um momento bom.", "signs_closed": "Trata com educação impecável e total distância emocional — quando Leão desliga o afeto, o palco fecha.", "never_text": "Nunca rebaixe, critique a aparência/caráter ou diminua o esforço que Leão fez pela relação.", "mature_texts": ["Sempre admirei a sua generosidade e o que vivemos juntos. Desejo muito sucesso no seu próximo capítulo.", "Reconheço onde falhei e o quanto você se dedicou. Independente de tudo, sigo torcendo por você.", "Vi a sua conquista com [tema real] — parabéns de verdade, você merece!"], "closure_tip": "A cura leonina passa por recuperar alegria própria e lembrar que seu valor não depende do aplauso de uma única pessoa."}, "forecast_2027": {"theme": "Brilhar com autenticidade sem precisar provar valor o tempo todo.", "best_quarter": "3º Trimestre (jul–set)", "main_alert": "Cuidado com orgulho travando conversas que poderiam ser leves em ago/out.", "love": "2027 favorece relacionamentos em que você é admirado(a) pelo que é de verdade, não por uma armadura forte.", "money": "Excelente energia para posicionamento pessoal, aumento de visibilidade e projetos ligados à imagem/criatividade.", "months": ["Janeiro pede disciplina na rotina e saúde.", "Fevereiro traz revisões importantes em relacionamentos.", "Março favorece acordos financeiros e clareza.", "Abril abre caminhos em estudos e viagens.", "Maio traz destaque profissional e visibilidade.", "Junho fortalece amizades e networking real.", "Julho pede silêncio, descanso e recarga antes do aniversário.", "Agosto é seu grande mês de renovação e presença.", "Setembro favorece organização financeira concreta.", "Outubro pede escuta leve em conversas próximas.", "Novembro convida a fortalecer vínculos familiares.", "Dezembro fecha com romance, criatividade e celebração."]}}, {"id": 5, "slug": "virgem", "name": "Virgem", "symbol": "♍︎", "dates": "23 ago – 22 set", "element": "Terra", "modality": "Mutável", "ruler": "Mercúrio", "opposite": 11, "keywords": ["Cuidado Prático", "Discernimento", "Ordem", "Verdade"], "love_essence": "Virgem não faz show: demonstra amor resolvendo a vida prática ao seu lado. Repara no detalhe que ninguém viu, apoia seus planos e ama quando sente sinceridade e evolução mútua.", "how_to_conquer": "Mostre coerência entre fala e atitude, respeite o tempo e a organização dele(a) e valorize os pequenos gestos silenciosos.", "turns_off": "Bagunça emocional constante, descumprimento de combinados, drama gratuito e falta de autocuidado básico.", "venus_style": "Atencioso, discreto e dedicado; oferece apoio prático, escuta e presença real.", "mars_style": "Critica quando se sente inseguro(a) ou sobrecarregado(a); busca resolver a raiz do problema.", "best_matches": [1, 9, 11, 3], "challenge_matches": [2, 8, 6], "living_guide": "Divida tarefas de forma justa e agradeça o cuidado diário. Quando Virgem sente parceria real, relaxa e se torna incrivelmente doce.", "shadow_pattern": "Tentar consertar o parceiro o tempo todo ou cobrar perfeição impossível para se proteger da decepção.", "career_2027": "Ótimo ciclo para especialização, organização de processos e cobrar melhor pelo trabalho minucioso que entrega.", "breakup": {"pride": 82, "nostalgia": 70, "return_chance": 44, "first_7_days": "Virgem analisa o fim em detalhes: o que fez, o que faltou, o que poderia ter sido diferente. Costuma canalizar a dor organizando a casa, o trabalho e a saúde.", "pride_vs_nostalgia": "Antes de terminar, Virgem costuma dar muitas chances silenciosas. Por isso, depois do rompimento, só considera voltar se houver prova prática e consistente de mudança — discurso bonito não convence.", "signs_return": "Volta a ajudar em algum detalhe prático, pergunta sobre um plano/estudo seu ou retoma conversa calma e objetiva.", "signs_closed": "A comunicação fica estritamente educada e limpa, sem margem para expectativa emocional.", "never_text": "Nunca mande promessas vagas ('eu vou mudar tudo') sem ação real — Virgem percebe inconsistência na hora.", "mature_texts": ["Tenho refletido com honestidade sobre os meus erros e já comecei a ajustar isso na minha rotina. Sem cobrança.", "Obrigado(a) por todo cuidado que você teve comigo. Desejo que você fique bem e em paz.", "Fiquei com uma dúvida prática sobre [tema real] — quando puder, me dá um retorno rápido."], "closure_tip": "Pare de se culpar pelos detalhes que não saíram perfeitos. Relação saudável é parceria de gente real, não projeto impecável."}, "forecast_2027": {"theme": "Trocar perfeccionismo por constância leve.", "best_quarter": "3º Trimestre (ago–out)", "main_alert": "Evite assumir a sobrecarga emocional de todo mundo nos períodos de Mercúrio Retrógrado.", "love": "O ano favorece vínculos maduros onde você não precisa ser 'perfeito(a)' para merecer carinho.", "money": "Excelente fase para otimizar gastos, organizar finanças e ganhar escala com método.", "months": ["Janeiro pede leveza no lazer e clareza afetiva.", "Fevereiro convida a ajustar hábitos e saúde.", "Março traz foco em acordos e parcerias.", "Abril pede cuidado com finanças compartilhadas.", "Maio abre espaço para cursos e novas ideias.", "Junho favorece reconhecimento profissional.", "Julho valoriza amizades e apoio de grupo.", "Agosto pede descanso mental e pausa estratégica.", "Setembro é seu recomeço anual com energia renovada.", "Outubro favorece ganhos e revisão de valores.", "Novembro pede calma nas conversas em família.", "Dezembro estabiliza casa e descanso merecido."]}}, {"id": 6, "slug": "libra", "name": "Libra", "symbol": "♎︎", "dates": "23 set – 22 out", "element": "Ar", "modality": "Cardinal", "ruler": "Vênus", "opposite": 0, "keywords": ["Harmonia", "Parceria", "Beleza", "Equilíbrio"], "love_essence": "Libra foi feito para a troca. Ama compartilhar beleza, respeito, elegância emocional e decisões a dois. Detesta grosseria e conflitos hostis — precisa de conversa civilizada para se abrir de verdade.", "how_to_conquer": "Cuide da estética e da gentileza, escute com atenção genuína e demonstre disposição para construir em parceria.", "turns_off": "Agressividade gratuita, egoísmo escancarado, falta de consideração e desrespeito em público.", "venus_style": "Charmoso, atencioso e romântico; valoriza reciprocidade, clima agradável e delicadeza no trato.", "mars_style": "Evita confrontos diretos e acumula incômodos até que o prato da balança vire de uma vez.", "best_matches": [2, 10, 0, 4], "challenge_matches": [3, 9, 5], "living_guide": "Pergunte sempre o que Libra realmente quer (não apenas o que agrada você) para evitar concessões ressentidas.", "shadow_pattern": "Adiar conversas difíceis por medo de desagradar e acabar saindo de um vínculo já desgastado internamente.", "career_2027": "Parcerias bem definidas, estética, consultoria e acordos justos — aprendendo a dizer 'não' sem culpa.", "breakup": {"pride": 74, "nostalgia": 82, "return_chance": 68, "first_7_days": "Libra sofre com o desequilíbrio e a perda do 'nós'. Pensa nos dois lados da história, evita barraco e pode demorar a cortar totalmente as pontes por querer sair em paz.", "pride_vs_nostalgia": "A saudade da companhia e da harmonia é muito forte. Libra frequentemente deixa uma porta entreaberta — o que pode gerar esperança se não houver clareza de intenção.", "signs_return": "Manda mensagem doce e respeitosa perguntando como você está, curte lembranças neutras ou sugere 'conversar com calma'.", "signs_closed": "Mantém gentileza superficial impecável, mas já evita qualquer encontro a sós ou assunto emocional.", "never_text": "Nunca seja ríspido(a), agressivo(a) ou force briga. Grosseria encerra instantaneamente a admiração libriana.", "mature_texts": ["Mesmo com o fim, fico feliz por termos vivido tudo com respeito. Desejo equilíbrio e leveza pra você.", "Percebi que guardei algumas coisas para evitar conflito. Hoje consigo conversar com calma e sinceridade.", "Se em algum momento fizer sentido pra você, adoraria tomar um café tranquilo só para colocar o papo em dia."], "closure_tip": "Se decidir seguir em frente, comunique com delicadeza *e* firmeza — bondade sem limite confunde os dois lados."}, "forecast_2027": {"theme": "Agradar menos por medo, escolher mais por verdade.", "best_quarter": "2º e 4º Trimestres", "main_alert": "Out/nov pede atenção redobrada a promessas ambíguas no amor.", "love": "O ano pede relações simétricas: quem só recebe sai de cena para dar espaço a quem também entrega.", "money": "Bom momento para parcerias profissionais claras, contratos revisados e valorização da sua marca pessoal.", "months": ["Janeiro pede equilíbrio entre casa e metas.", "Fevereiro traz criatividade e charme em alta.", "Março favorece ajustar rotina e bem-estar.", "Abril coloca parcerias e acordos em destaque.", "Maio convida a organizar finanças compartilhadas.", "Junho favorece viagens, cursos e expansão.", "Julho traz foco em carreira e posicionamento.", "Agosto fortalece amizades e projetos em rede.", "Setembro pede introspecção antes do aniversário.", "Outubro é seu mês de virada — decida com clareza.", "Novembro favorece ganhos e segurança financeira.", "Dezembro convida a encontros leves e celebração."]}}, {"id": 7, "slug": "escorpiao", "name": "Escorpião", "symbol": "♏︎", "dates": "23 out – 21 nov", "element": "Água", "modality": "Fixo", "ruler": "Plutão / Marte", "opposite": 1, "keywords": ["Profundidade", "Lealdade", "Transformação", "Intuição"], "love_essence": "Escorpião não conhece o meio-termo no afeto. Ou entrega lealdade absoluta e presença visceral, ou prefere não entrar. Lê mentiras à distância e busca um vínculo verdadeiro onde ninguém precise fingir.", "how_to_conquer": "Seja 100% honesto(a), sustente olhar e conversa profunda, e respeite a privacidade dele(a) até a confiança florescer.", "turns_off": "Mentira pequena, falsidade, superficialidade, traição de confiança e tentativa de manipulação.", "venus_style": "Intenso, magnético, protetor e exclusivo; cria laços de alma difícil de esquecer.", "mars_style": "Estratégico e persistente; não esquece fácil quando se sente traído, mas defende quem ama sem recuar.", "best_matches": [3, 11, 1, 9], "challenge_matches": [4, 10, 2], "living_guide": "Transparência total é o maior afrodisíaco escorpiano. Dizer uma verdade difícil dói bem menos do que omitir.", "shadow_pattern": "Testar a lealdade do outro por medo de abandono e confundir ciúme/controle com profundidade.", "career_2027": "Poder de reinvenção, inteligência estratégica e construção de autonomia financeira sólida.", "breakup": {"pride": 94, "nostalgia": 91, "return_chance": 48, "first_7_days": "Escorpião fecha as cortinas e some para processar tudo sozinho(a). Não espere drama público: o furacão acontece em silêncio absoluto. Pode arquivar conversas ou silenciar redes para se proteger.", "pride_vs_nostalgia": "A memória afetiva é fortíssima — Escorpião não esquece vínculos profundos. Mas se o término envolveu desrespeito ou mentira, a decisão de cortar tende a ser definitiva.", "signs_return": "Volta a observar discretamente em silêncio, retoma contato apenas com uma mensagem direta, séria e sem rodeios.", "signs_closed": "Bloqueio limpo ou indiferença total — o oposto de amar, para Escorpião, é deixar de sentir qualquer curiosidade.", "never_text": "Nunca minta, nunca use jogo de ciúme e nunca exponha detalhes íntimos da relação para terceiros.", "mature_texts": ["Reconheço o quanto a nossa entrega foi real e respeito o seu silêncio agora. Sem cobranças.", "Quero ser honesto(a): errei em [ponto específico] e assumo minha responsabilidade nisso.", "Independente do que vier pela frente, tenho gratidão pelo que aprendi com você."], "closure_tip": "Para encerrar bem, transforme a intensidade da dor em reconstrução pessoal — Escorpião renasce mais forte quando larga o controle."}, "forecast_2027": {"theme": "Renovação real sem carregar mágoas antigas.", "best_quarter": "4º Trimestre (out–dez)", "main_alert": "Evite decisões impulsivas em momentos de ciúme ou tensão no fim do ano.", "love": "2027 convida a baixar a guarda com quem provar consistência. Relações mornas se encerram para dar lugar a vínculos verdadeiros.", "money": "Bom ano para quitar pendências antigas, investir com estratégia e cortar vazamentos silenciosos.", "months": ["Janeiro favorece conversas sinceras e foco.", "Fevereiro pede acolhimento emocional em casa.", "Março reacende desejo, arte e projetos autorais.", "Abril pede rotina forte e disciplina física.", "Maio ilumina parcerias e decisões afetivas.", "Junho pede cautela com finanças compartilhadas.", "Julho favorece estudos e ampliação de visão.", "Agosto impulsiona metas de carreira.", "Setembro valoriza alianças e bons amigos.", "Outubro pede silêncio, limpeza e encerramentos.", "Novembro é seu renascimento pessoal — coragem.", "Dezembro estabiliza ganhos e tranquilidade."]}}, {"id": 8, "slug": "sagitario", "name": "Sagitário", "symbol": "♐︎", "dates": "22 nov – 21 dez", "element": "Fogo", "modality": "Mutável", "ruler": "Júpiter", "opposite": 2, "keywords": ["Liberdade", "Verdade", "Expansão", "Otimismo"], "love_essence": "Sagitário ama como quem embarca numa viagem inesquecível. Busca parceria que ria das coisas, tenha visão de futuro e nunca transforme o relacionamento em gaiola.", "how_to_conquer": "Proponha experiências novas, respeite os momentos de autonomia e converse sobre sonhos, viagens e ideias grandes.", "turns_off": "Controle excessivo, rotina fechada sem respiro, falta de humor e pessimismo crônico.", "venus_style": "Alegre, direto e aventureiro; ama alguém que também seja o seu melhor amigo(a).", "mars_style": "Fala a verdade sem filtro quando se sente pressionado, mas raramente guarda rancor por muito tempo.", "best_matches": [0, 4, 2, 10], "challenge_matches": [5, 11, 1], "living_guide": "Dê liberdade com acordos claros: Sagitário fica por vontade própria muito mais firme do que por obrigação.", "shadow_pattern": "Confundir fuga com liberdade e prometer mais do que consegue sustentar na rotina.", "career_2027": "Expansão por estudos, viagens, ensino ou trabalho remoto — foco em concluir o que começa.", "breakup": {"pride": 78, "nostalgia": 64, "return_chance": 60, "first_7_days": "Sagitário busca ar livre, movimento, viagens curtas ou festas com amigos para não se sentir sufocado(a). Tende a filosofar sobre o fim rapidamente — a dor bate de verdade semanas depois.", "pride_vs_nostalgia": "Se o término não teve sufocamento, lembra com muito carinho e sem rancor. O retorno costuma acontecer quando volta a haver leveza e espaço.", "signs_return": "Reaparece de forma leve, manda foto de um lugar ou pergunta sobre seus planos futuros.", "signs_closed": "Trata como um capítulo bonito já encerrado e foca totalmente no próximo horizonte.", "never_text": "Nunca tente culpá-lo(a) ou cobrar satisfações sobre onde está. Isso confirma para Sagitário que terminar foi o certo.", "mature_texts": ["Guardo só coisa boa das nossas risadas e aventuras. Te desejo caminhos incríveis!", "Com o tempo percebi que nós dois merecíamos mais leveza. Obrigado(a) pelo aprendizado.", "Passei por [lugar/tema em comum] e lembrei de você. Como estão os planos novos?"], "closure_tip": "Agradeça o que expandiu sua visão e deixe a estrada aberta para o que vem — com honestidade, sem fuga emocional."}, "forecast_2027": {"theme": "Crescer com direção: liberdade com compromisso real.", "best_quarter": "1º e 4º Trimestres", "main_alert": "Evite abraçar dez planos ao mesmo tempo sem terminar os dois principais.", "love": "2027 favorece relacionamentos que somam crescimento e humor. Para casais, planejar uma viagem ou novo objetivo reacende tudo.", "money": "Bom momento para investir em conhecimento que multiplica renda e expandir contatos.", "months": ["Janeiro pede metas financeiras realistas.", "Fevereiro traz boas conversas e contatos.", "Março pede atenção à casa e raízes.", "Abril aquece romance e criatividade.", "Maio favorece organizar saúde e rotina.", "Junho destaca relações e acordos claros.", "Julho pede cautela com despesas extras.", "Agosto favorece viagens e novos horizontes.", "Setembro traz avanços na carreira.", "Outubro ativa amizades e projetos coletivos.", "Novembro pede pausa e clareza antes de agir.", "Dezembro renova entusiasmo e novas metas."]}}, {"id": 9, "slug": "capricornio", "name": "Capricórnio", "symbol": "♑︎", "dates": "22 dez – 19 jan", "element": "Terra", "modality": "Cardinal", "ruler": "Saturno", "opposite": 3, "keywords": ["Compromisso", "Respeito", "Solidez", "Ambição"], "love_essence": "Capricórnio não perde tempo com jogo vazio. Quando entra numa relação, pensa no longo prazo: caráter, respeito, parceria e construção real. É muito mais romântico e fiel do que a fama fria sugere.", "how_to_conquer": "Demonstre maturidade, palavra firme, objetivos claros e respeito ao tempo dele(a). Consistência conquista muito mais que intensidade passageira.", "turns_off": "Irresponsabilidade, drama desnecessário, futilidade e falta de respeito aos próprios compromissos.", "venus_style": "Discreto, leal e sério; prova amor construindo segurança e protegendo quem ama.", "mars_style": "Controlado e objetivo; prefere resolver fatos com plano concreto a discutir emoções no grito.", "best_matches": [1, 5, 7, 3], "challenge_matches": [0, 6, 4], "living_guide": "Seja claro(a) sobre tempo, finanças e planos de futuro. Capricórnio relaxa de verdade quando sabe que pode contar com você.", "shadow_pattern": "Colocar o trabalho como escudo para não mostrar vulnerabilidade e parecer mais duro(a) do que realmente é.", "career_2027": "Ano de colheita, autoridade e estruturação sólida — desde que você delegue e não carregue tudo sozinho(a).", "breakup": {"pride": 90, "nostalgia": 74, "return_chance": 42, "first_7_days": "Capricórnio mergulha no trabalho e mantém postura inabalável. A dor existe, mas é vivida longe dos olhos de todo mundo. Não espere impulsos de madrugada.", "pride_vs_nostalgia": "Por avaliar tudo com responsabilidade, Capricórnio só termina quando já concluiu que a base quebrou. Volta apenas se perceber maturidade real e plano viável.", "signs_return": "Retoma contato com assunto objetivo, mantém respeito absoluto e demonstra interesse sincero em saber como você está se saindo.", "signs_closed": "Desliga completamente de forma madura e direta — não alimenta falsa esperança.", "never_text": "Nunca tente causar drama, mandar indiretas ou apelar emocionalmente em excesso.", "mature_texts": ["Respeito a sua decisão e tenho muito orgulho do respeito que sempre tivemos. Desejo o melhor na sua caminhada.", "Pensei com calma e entendo os pontos que precisavam amadurecer. Obrigado(a) pela sinceridade.", "Vi uma notícia sobre [área de interesse real] e lembrei da sua dedicação. Parabéns pelo foco!"], "closure_tip": "Permita-se sentir o luto de verdade em vez de apenas trabalhar até exaustão — sentir não diminui sua força."}, "forecast_2027": {"theme": "Construir sucesso sem esquecer de viver o presente.", "best_quarter": "1º e 3º Trimestres", "main_alert": "Cuidado para não transformar afeto em obrigação rígida durante jun/jul.", "love": "O ano favorece relações sérias e maduras que apoiam sua paz (e não viram mais uma cobrança).", "money": "Excelente ciclo de consolidação, reserva, negócios sólidos e reconhecimento de longo prazo.", "months": ["Janeiro inaugura metas claras para o ano inteiro.", "Fevereiro pede revisão calma em orçamento.", "Março favorece estudos e conversas úteis.", "Abril pede cuidado e afeto na família.", "Maio aquece romance, hobbies e prazer real.", "Junho pede foco em rotina e saúde preventiva.", "Julho coloca parcerias e acordos em evidência.", "Agosto pede clareza em finanças conjuntas.", "Setembro favorece expansão e cursos.", "Outubro traz visibilidade e conquistas na carreira.", "Novembro fortalece alianças e bons contatos.", "Dezembro convida a descansar e revisar o ciclo."]}}, {"id": 10, "slug": "aquario", "name": "Aquário", "symbol": "♒︎", "dates": "20 jan – 18 fev", "element": "Ar", "modality": "Fixo", "ruler": "Urano / Saturno", "opposite": 4, "keywords": ["Autenticidade", "Futuro", "Amizade", "Liberdade"], "love_essence": "Aquário ama diferente do roteiro tradicional: primeiro precisa ser seu amigo(a), admirar sua cabeça e sentir que nenhum dos dois precisa se anular para estar junto. É surpreendentemente leal quando encontra respeito genuíno.", "how_to_conquer": "Seja autêntico(a), converse sobre futuro e ideias diferentes, e dê espaço sem fazer cobrança passiva.", "turns_off": "Ciúme possessivo, padrões sufocantes ('todo casal tem que fazer assim') e falta de originalidade emocional.", "venus_style": "Livre, leal, mental e fora do óbvio; valoriza companheirismo inteligente.", "mars_style": "Se afasta emocionalmente quando pressionado(a) demais, buscando esfriar a cabeça antes de conversar.", "best_matches": [2, 6, 4, 8], "challenge_matches": [1, 7, 3], "living_guide": "Construa rituais próprios do casal em vez de copiar fórmulas prontas. Respeito à individualidade fortalece o laço.", "shadow_pattern": "Usar distância emocional para não depender de ninguém e evitar admitir quando está ferido(a).", "career_2027": "Inovação, tecnologia, projetos independentes e criação de comunidade com identidade própria.", "breakup": {"pride": 86, "nostalgia": 58, "return_chance": 54, "first_7_days": "Aquário tende a racionalizar rápido e buscar espaço total. Pode parecer surpreendentemente frio(a) no primeiro impacto — mas isso costuma ser proteção mental para organizar os sentimentos.", "pride_vs_nostalgia": "Prefere manter respeito e amizade do que rancor. A saudade aparece quando percebe que a troca mental e a liberdade que vocês tinham são difíceis de achar.", "signs_return": "Manda um artigo, link ou pensamento curioso semanas depois — sinal claro de que ainda pensa em você.", "signs_closed": "Educação impecável, distância constante e nenhuma abertura para conversas pessoais.", "never_text": "Nunca faça chantagem emocional ou tente impor culpa — Aquário se desconecta instantaneamente diante de controle.", "mature_texts": ["Respeito o seu espaço e levo com carinho a nossa troca. Fique bem!", "Gosto da forma como sempre conseguimos conversar com respeito. Sem pressão, só passando pra desejar boa semana.", "Lembrei da sua visão sobre [tema inteligente] vendo isso hoje — achei que ia curtir."], "closure_tip": "Nem toda despedida precisa virar amizade no dia seguinte. Dê tempo para a emoção decantar antes de manter contato."}, "forecast_2027": {"theme": "Ser quem você é sem precisar se isolar do afeto.", "best_quarter": "1º e 3º Trimestres", "main_alert": "Evite cortar vínculos bons por impulso de independência em fev/ago.", "love": "O ano favorece conexões autênticas e maduras — menos distância emocional, mais presença honesta.", "money": "Excelente ciclo para ideias digitais, inovação prática e renda com autonomia.", "months": ["Janeiro pede silêncio estratégico e clareza.", "Fevereiro é seu recomeço anual com novas ideias.", "Março favorece organização de renda e talentos.", "Abril movimenta estudos e contatos.", "Maio pede cuidado com casa e família.", "Junho aquece romance e prazer criativo.", "Julho pede rotina limpa e equilíbrio.", "Agosto coloca vínculos e parcerias no centro.", "Setembro pede atenção a acordos financeiros.", "Outubro abre espaço para viagens e visão ampla.", "Novembro traz avanço e visibilidade profissional.", "Dezembro celebra amizades e pertencimento."]}}, {"id": 11, "slug": "peixes", "name": "Peixes", "symbol": "♓︎", "dates": "19 fev – 20 mar", "element": "Água", "modality": "Mutável", "ruler": "Netuno / Júpiter", "opposite": 5, "keywords": ["Empatia", "Sensibilidade", "Imaginação", "Cura"], "love_essence": "Peixes ama com alma aberta, poesia e empatia profunda. Enxerga o melhor do outro mesmo quando a pessoa ainda não acredita nisso. Precisa de reciprocidade real e limites claros para não se doar além da conta.", "how_to_conquer": "Seja gentil, honesto(a) com seus sentimentos, escute de coração aberto e mostre presença concreta na rotina.", "turns_off": "Cinismo, dureza gratuita, falta de sensibilidade e quem se aproveita da boa vontade pisciana.", "venus_style": "Sonhador, entregue, criativo e doce; transforma encontros simples em memórias afetivas.", "mars_style": "Evita confronto aberto; quando se sente magoado demais, vai se dissolvendo aos poucos em silêncio.", "best_matches": [3, 7, 5, 1], "challenge_matches": [2, 8, 0], "living_guide": "Unir sonho com pés no chão: combine expectativas concretas e proteja momentos de descanso emocional.", "shadow_pattern": "Idealizar o potencial de alguém que não entrega o básico e fugir de conversas firmes por pena.", "career_2027": "Criatividade, arte, cuidado, comunicação sensível e espiritualidade prática ganham forma quando há disciplina.", "breakup": {"pride": 58, "nostalgia": 96, "return_chance": 74, "first_7_days": "Peixes vive a separação com enorme sensibilidade. Costuma sonhar com a pessoa, ouvir músicas marcantes e sentir dificuldade em aceitar que acabou. Às vezes tenta compreender até os erros do outro antes de se proteger.", "pride_vs_nostalgia": "É o signo mais propenso a perdoar e guardar esperança de reencontro. O ponto de atenção é diferenciar amor real de saudade idealizada.", "signs_return": "Manda mensagem doce, posta indiretas sensíveis (música/frase) ou reaparece perguntando se você está em paz.", "signs_closed": "Desaparece suavemente e encerra o vínculo com silêncio definitivo — quando Peixes esvazia o sonho, não volta.", "never_text": "Nunca seja cruel ou prometa retorno que você não pretende cumprir. Ilusão fere o dobro.", "mature_texts": ["Sempre vou lembrar com carinho da sua sensibilidade. Desejo muita luz e paz para o seu caminho.", "Quero ser sincero(a) e gentil: estou respeitando este momento para cuidar bem de mim também.", "Ouvi [música/tema leve] e desejei que você esteja cercado(a) de coisas boas."], "closure_tip": "Ame a história pelo que foi — sem confundir empatia com voltar para um lugar que já não te faz bem."}, "forecast_2027": {"theme": "Transformar sensibilidade em direção concreta.", "best_quarter": "2º e 4º Trimestres", "main_alert": "Cuidado para não prometer demais ou idealizar pessoas em fev/mar e out/nov.", "love": "O ano favorece amores com pé no chão e afeto claro. Relações confusas perdem força.", "money": "Bom ciclo para tirar projetos criativos do papel com organização simples e metas mensais.", "months": ["Janeiro fortalece amizades e apoio de grupo.", "Fevereiro pede recolhimento e intuição antes do aniversário.", "Março é seu recomeço anual — plante com clareza.", "Abril favorece finanças e valorização própria.", "Maio ativa conversas e aprendizados.", "Junho pede acolhimento no lar e família.", "Julho reacende romance e criatividade.", "Agosto pede rotina leve e saúde em dia.", "Setembro coloca vínculos e parcerias em foco.", "Outubro convida a encerrar ciclos e revisar finanças.", "Novembro expande sonhos, estudos e viagens.", "Dezembro traz reconhecimento merecido na carreira."]}}], "capitals": [{"name": "São Paulo (SP)", "lat": -23.55, "lon": -46.63}, {"name": "Rio de Janeiro (RJ)", "lat": -22.91, "lon": -43.17}, {"name": "Belo Horizonte (MG)", "lat": -19.92, "lon": -43.94}, {"name": "Brasília (DF)", "lat": -15.79, "lon": -47.88}, {"name": "Salvador (BA)", "lat": -12.97, "lon": -38.5}, {"name": "Curitiba (PR)", "lat": -25.43, "lon": -49.27}, {"name": "Porto Alegre (RS)", "lat": -30.03, "lon": -51.23}, {"name": "Recife (PE)", "lat": -8.05, "lon": -34.88}, {"name": "Fortaleza (CE)", "lat": -3.72, "lon": -38.53}, {"name": "Florianópolis (SC)", "lat": -27.59, "lon": -48.55}, {"name": "Goiânia (GO)", "lat": -16.69, "lon": -49.26}, {"name": "Belém (PA)", "lat": -1.46, "lon": -48.5}, {"name": "Manaus (AM)", "lat": -3.12, "lon": -60.02}, {"name": "Vitória (ES)", "lat": -20.32, "lon": -40.34}, {"name": "Natal (RN)", "lat": -5.79, "lon": -35.21}, {"name": "João Pessoa (PB)", "lat": -7.12, "lon": -34.86}, {"name": "Maceió (AL)", "lat": -9.67, "lon": -35.74}, {"name": "Aracaju (SE)", "lat": -10.95, "lon": -37.07}, {"name": "Teresina (PI)", "lat": -5.09, "lon": -42.8}, {"name": "São Luís (MA)", "lat": -2.53, "lon": -44.3}, {"name": "Campo Grande (MS)", "lat": -20.47, "lon": -54.62}, {"name": "Cuiabá (MT)", "lat": -15.6, "lon": -56.1}, {"name": "Palmas (TO)", "lat": -10.18, "lon": -48.33}, {"name": "Porto Velho (RO)", "lat": -8.76, "lon": -63.9}, {"name": "Rio Branco (AC)", "lat": -9.97, "lon": -67.81}, {"name": "Boa Vista (RR)", "lat": 2.82, "lon": -60.67}, {"name": "Macapá (AP)", "lat": 0.03, "lon": -51.07}], "mercuryRetro2027": [{"dates": "09 fev – 03 mar 2027", "signs": "Peixes → Aquário", "tip": "Rever promessas, expectativas emocionais e conversas pendentes com ex ou amigos."}, {"dates": "10 jun – 04 jul 2027", "signs": "Câncer", "tip": "Atenção a mal-entendidos familiares, nostalgia súbita e mensagens enviadas no impulso."}, {"dates": "07 out – 28 out 2027", "signs": "Escorpião", "tip": "Cuidado com ciúme, desconfiança e segredos antigos vindo à tona — respire antes de responder."}], "eclipses2027": [{"date": "06 fev 2027", "title": "Eclipse Solar Anular em Aquário", "tip": "Virada em amizades, projetos digitais e independência pessoal."}, {"date": "20 fev 2027", "title": "Eclipse Lunar Penumbral em Virgem", "tip": "Limpeza de rotina, perfeccionismo e hábitos desgastantes."}, {"date": "18 jul 2027", "title": "Eclipse Lunar Penumbral em Capricórnio", "tip": "Ajuste entre ambição profissional e presença afetiva."}, {"date": "02 ago 2027", "title": "Eclipse Solar Total em Leão", "tip": "Coragem para assumir protagonismo, autoestima e novos começos no amor."}], "oracles": ["O silêncio também responde. Não force quem já mostrou onde quer estar.", "Sua intuição percebeu semanas atrás o que a sua cabeça só admitiu hoje.", "Compatibilidade sem respeito é apenas química passageira.", "Antes de mandar a mensagem, pergunte: quero diálogo ou só aliviar a ansiedade?", "Quem quer ficar não exige que você diminua o próprio tamanho.", "Nem toda saudade é convite para voltar — às vezes é só despedida fazendo efeito.", "Atenção ao que se repete: o padrão sempre diz mais do que a promessa.", "Energia gasta explicando o óbvio é energia tirada do seu próximo ciclo.", "Hoje favorece conversas calmas, verdades simples e decisões sem pressa.", "Soltar o controle não é perder: é parar de carregar o que não é seu.", "Amor maduro não dá frio na barriga de medo — dá paz para respirar.", "Feche a aba mental do passado. Clareza só nasce com espaço vazio."], "numerologyLifePath": {"1": {"title": "O Pioneiro Independente", "essence": "Nasceu para abrir caminhos, liderar pelo exemplo e aprender a confiar na própria iniciativa antes de esperar aprovação externa.", "love": "Ama com coragem e lealdade, mas precisa de autonomia para respirar. Admira quem tem voz própria e não anula a si mesmo.", "challenge": "Impaciência, teimosia e tendência a resolver tudo sozinho(a) sem pedir apoio.", "advice": "Divida planos em vez de apenas tomar decisões prontas — parceria multiplica sua força."}, "2": {"title": "O Elo Sensível", "essence": "Diplomático(a), intuitivo(a) e atento(a) às entrelinhas. Enxerga nuances emocionais que a maioria ignora e valoriza paz nas relações.", "love": "Entrega afeto genuíno, escuta e cuidado diário. Busca um vínculo onde haja reciprocidade real e conversa calma.", "challenge": "Agradar demais para evitar conflito e absorver o humor das pessoas próximas.", "advice": "Coloque limites claros com gentileza — dizer não preserva o afeto verdadeiro."}, "3": {"title": "A Voz Criativa", "essence": "Expressivo(a), comunicativo(a) e magnético(a). Traz humor, cor e leveza aos ambientes e aprende melhor trocando ideias.", "love": "Se apaixona por boas conversas, risadas sinceras e conexão criativa. Precisa de estímulo mental para não cair no tédio.", "challenge": "Dispersão, dramatização momentânea ou dificuldade em ficar quieto(a) quando algo dói.", "advice": "Transforme emoção intensa em diálogo direto em vez de guardar ou ironizar."}, "4": {"title": "O Construtor Firme", "essence": "Prático(a), confiável e focado(a) no que dura. Valoriza respeito, constância e promessas cumpridas na vida real.", "love": "Demonstra amor na rotina: presença, proteção, organização e compromisso concreto de longo prazo.", "challenge": "Rigidez diante de mudanças inesperadas e excesso de autocrítica.", "advice": "Reserve espaço para o inesperado e para o afeto sem agenda rígida."}, "5": {"title": "O Espírito Livre", "essence": "Curioso(a), adaptável e movido(a) por experiência. Cresce viajando, testando caminhos novos e saindo da estagnação.", "love": "Ama sem gaiola: busca parceria aventureira, honesta e viva. Foge de rotina sufocante e ciúme possessivo.", "challenge": "Impulsividade afetiva e tendência a trocar de ciclo quando a primeira dificuldade aparece.", "advice": "Liberdade de verdade combina com acordos claros — não com falta de compromisso."}, "6": {"title": "O Guardião do Afeto", "essence": "Acolhedor(a), protetor(a) e voltado(a) para família, casa e cuidado mútuo. Tem forte senso de beleza e responsabilidade.", "love": "Ama profundamente e sonha com união harmônica. Cuida dos detalhes que fazem o outro se sentir em casa.", "challenge": "Tentar salvar todo mundo e cobrar perfeição silenciosa de quem ama.", "advice": "Cuide primeiro do seu próprio limite para continuar amando sem ressentimento."}, "7": {"title": "O Investigador da Verdade", "essence": "Analítico(a), profundo(a) e reservado(a). Prefere qualidade a quantidade e precisa de silêncio para processar o mundo.", "love": "Demora para confiar, mas entrega vínculo raro quando encontra inteligência emocional e respeito à privacidade.", "challenge": "Fechar-se demais na hora da dor e analisar sentimentos até travar a ação.", "advice": "Compartilhe um pouco do que sente antes que a distância vire muro."}, "8": {"title": "O Estrategista de Força", "essence": "Determinado(a), ambicioso(a) e focado(a) em realização material e autonomia. Respeita competência e palavra firme.", "love": "Protetor(a) e leal — escolhe quem caminha junto e respeita suas metas. Busca parceria madura e admiração mútua.", "challenge": "Querer controlar resultados ou parecer frio(a) para não expor fragilidade.", "advice": "Vulnerabilidade honesta aproxima mais do que demonstrar invencibilidade o tempo todo."}, "9": {"title": "A Alma Empática", "essence": "Compassivo(a), idealista e com visão ampla. Sente empatia natural pelas dores humanas e atravessa ciclos fortes de transformação.", "love": "Ama com generosidade e perdão. Precisa de reciprocidade para não carregar sozinho(a) o peso emocional do casal.", "challenge": "Apego ao passado, idealização excessiva e dificuldade em encerrar histórias desgastadas.", "advice": "Fechar um ciclo com carinho abre espaço para um amor realmente presente."}, "11": {"title": "Número Mestre — O Intuitivo Inspirador", "essence": "Sensibilidade elevada, intuição aguçada e forte percepção de ambientes e pessoas. Traz o brilho do 2 com voltagem extra.", "love": "Anseia por conexão verdadeira de alma, conversa franca e respeito à própria sensibilidade.", "challenge": "Ansiedade mental, sobrecarga emocional e oscilação entre confiança e dúvida.", "advice": "Aterre suas ideias no corpo: sono, rotina calma e pés no chão equilibram sua intuição."}, "22": {"title": "Número Mestre — O Grande Realizador", "essence": "Une visão ampla com capacidade concreta de construção. Potencial para tirar projetos duradouros do papel.", "love": "Quer parceria sólida que respeite propósito, dignidade e construção real em conjunto.", "challenge": "Pressão interna exagerada e dificuldade em desacelerar a mente.", "advice": "Lembre-se de que descansar e aproveitar o vínculo faz parte da construção."}, "33": {"title": "Número Mestre — O Cuidador Luminoso", "essence": "Vocação rara de escuta, ensino e acolhimento. Impacta pessoas pela presença gentil e verdadeira.", "love": "Entrega amor profundo e compassivo, buscando relações éticas e de cuidado mútuo.", "challenge": "Sacrificar as próprias necessidades para sustentar as crises alheias.", "advice": "Empatia madura inclui proteger a própria energia com firmeza."}}, "personalYear2027": {"1": "Ano de plantar e recomeçar: coragem para iniciar projetos, assumir independência e deixar padrões antigos para trás.", "2": "Ano de escuta, paciência e parcerias: relacionamentos pedem calma, cooperação e menos ansiedade por respostas imediatas.", "3": "Ano de expressão, encontros e visibilidade: comunicação em alta, romance leve e ótimas chances de se destacar.", "4": "Ano de estruturar base: organize finanças, rotina, saúde e acordos concretos — colheita para quem tiver disciplina.", "5": "Ano de movimento e virada: mudanças positivas, viagens, novos contatos e necessidade de desapegar do controle rígido.", "6": "Ano de lar, família e escolhas afetivas: relações ganham peso real — ótimo para firmar compromissos ou curar pendências.", "7": "Ano de clareza interna: desacelere para estudar, filtrar companhias e tomar decisões mais conscientes.", "8": "Ano de colheita financeira e poder pessoal: colha o esforço dos últimos anos com planejamento e limites claros.", "9": "Ano de encerramento e limpeza: feche abas abertas (mágoas, hábitos, vínculos esgotados) para iniciar um ciclo limpo em 2028."}, "moonPhases": [{"name": "Lua Nova", "range": [0, 45], "desc": "Instinto de recomeço. No amor, traz sinceridade visceral, desejo de novidade e coração espontâneo."}, {"name": "Crescente Inicial", "range": [45, 90], "desc": "Coragem para superar o passado. Em vínculos, quer evoluir junto e construir algo próprio."}, {"name": "Quarto Crescente", "range": [90, 135], "desc": "Energia de ação e decisão. Não suporta ficar indefinido(a) — resolve atritos de frente."}, {"name": "Gibosa Crescente", "range": [135, 180], "desc": "Busca aprimoramento e propósito. Ama com dedicação e quer crescer emocionalmente ao lado de alguém."}, {"name": "Lua Cheia", "range": [180, 225], "desc": "Emoções à flor da pele e forte necessidade de troca. Aprende muito sobre si através do espelho do outro."}, {"name": "Gibosa Minguante", "range": [225, 270], "desc": "Sabedoria afetiva e vontade de compartilhar experiências. Valoriza diálogo franco e significado."}, {"name": "Quarto Minguante", "range": [270, 315], "desc": "Independência emocional e filtro maduro. Prefere qualidade e paz a drama constante."}, {"name": "Minguante Balsâmica", "range": [315, 360], "desc": "Intuição profunda e alma acolhedora. Carrega forte memória emocional e talento para fechar ciclos."}], "chineseZodiac": [{"animal": "Rato", "love": "Esperto(a), atento(a) e muito fiel a quem conquista sua confiança.", "match": "Dragão, Macaco e Boi"}, {"animal": "Boi", "love": "Estável, protetor(a) e paciente — prova amor na constância diária.", "match": "Rato, Serpente e Galo"}, {"animal": "Tigre", "love": "Apaixonado(a), corajoso(a) e magnético(a); precisa de admiração mútua.", "match": "Cavalo, Cão e Porco"}, {"animal": "Coelho", "love": "Gentil, romântico(a) e diplomático(a); busca paz e carinho verdadeiro.", "match": "Cabra, Porco e Cão"}, {"animal": "Dragão", "love": "Intenso(a), leal e inspirador(a); gosta de vínculos vivos e grandes planos.", "match": "Rato, Macaco e Galo"}, {"animal": "Serpente", "love": "Profundo(a), intuitivo(a) e seletivo(a); não entrega o coração por impulso.", "match": "Boi, Galo e Macaco"}, {"animal": "Cavalo", "love": "Livre, alegre e sincero(a); ama com entusiasmo quando não se sente preso(a).", "match": "Tigre, Cabra e Cão"}, {"animal": "Cabra", "love": "Afetuoso(a), criativo(a) e sensível; valoriza acolhimento e beleza.", "match": "Coelho, Cavalo e Porco"}, {"animal": "Macaco", "love": "Inteligente, divertido(a) e sedutor(a); precisa de conversa estimulante.", "match": "Rato, Dragão e Serpente"}, {"animal": "Galo", "love": "Direto(a), dedicado(a) e leal; respeita palavra firme e cuidado.", "match": "Boi, Serpente e Dragão"}, {"animal": "Cão", "love": "Companheiro(a), ético(a) e protetor(a); defende quem ama sem recuar.", "match": "Tigre, Coelho e Cavalo"}, {"animal": "Porco", "love": "Generoso(a), doce e honesto(a); ama de verdade e busca tranquilidade.", "match": "Coelho, Cabra e Tigre"}]};
+    const SIGNS = DATA.signs;
+    const ELEMENTS = DATA.elements;
+    const CAPITALS = DATA.capitals;
+    const MONTHS_PT = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
+    const $ = id => document.getElementById(id);
+
+    const state = {
+      vip: checkInitialVip(),
+      activeTab: 'sinastria',
+      selected2027: 0,
+      selectedOracle: 0,
+      lastSynastry: null,
+      lastNatal: null
+    };
+
+    function checkInitialVip() {
+      try {
+        const param = (new URLSearchParams(location.search).get('acesso') || '').toUpperCase();
+        if (param === CONFIG.vipCode) {
+          localStorage.setItem(CONFIG.vipStorageKey, CONFIG.vipCode);
+          return true;
+        }
+        return localStorage.getItem(CONFIG.vipStorageKey) === CONFIG.vipCode;
+      } catch { return false; }
+    }
+
+    function showToast(msg) {
+      const el = $('toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window.__vaToast);
+      window.__vaToast = setTimeout(() => el.classList.remove('show'), 2700);
+    }
+
+    function applyCheckoutLinks() {
+      const href = CONFIG.checkoutUrl || '#oferta';
+      ['offerCheckoutLink', 'modalCheckoutBtn'].forEach(id => {
+        const el = $(id);
+        if (!el) return;
+        el.href = href;
+        if (CONFIG.checkoutUrl) {
+          el.target = '_blank';
+          el.rel = 'noopener';
+        } else {
+          el.onclick = (e) => {
+            e.preventDefault();
+            showToast('Link de checkout em ativação! Código VIP de teste: VA2027VIP');
+          };
+        }
+      });
+      if (CONFIG.supportEmail) {
+        $('footerSupportLine').innerHTML = `Suporte: <a href="mailto:${CONFIG.supportEmail}" style="color:var(--gold);">${CONFIG.supportEmail}</a>`;
+      }
+    }
+
+    function syncVipUi() {
+      $('promoStrip').classList.toggle('hidden', state.vip);
+      $('headerCtaBtn').classList.toggle('hidden', state.vip);
+      $('headerMemberBtn').classList.toggle('hidden', state.vip);
+      $('vipBadge').classList.toggle('hidden', !state.vip);
+      $('oferta').classList.toggle('hidden', state.vip);
+    }
+
+    // =========================================================================
+    // REAL CLIENT-SIDE ASTRONOMY (Sun, Moon Jean Meeus, Venus, Mars, Ascendant)
+    // =========================================================================
+    const DEG2RAD = Math.PI / 180;
+    const RAD2DEG = 180 / Math.PI;
+    const norm360 = x => ((x % 360) + 360) % 360;
+
+    function julianDay(year, month, day, hourUtc = 12) {
+      if (month <= 2) { year -= 1; month += 12; }
+      const A = Math.floor(year / 100);
+      const B = 2 - A + Math.floor(A / 4);
+      return Math.floor(365.25 * (year + 4716)) + Math.floor(30.6001 * (month + 1)) + day + hourUtc / 24 + B - 1524.5;
+    }
+
+    function sunLongitude(jd) {
+      const T = (jd - 2451545.0) / 36525.0;
+      const L0 = norm360(280.46646 + 36000.76983 * T + 0.0003032 * T * T);
+      const M = norm360(357.52911 + 35999.05029 * T - 0.0001537 * T * T);
+      const Mr = M * DEG2RAD;
+      const C = (1.914602 - 0.004817 * T) * Math.sin(Mr) + 0.019993 * Math.sin(2 * Mr) + 0.000289 * Math.sin(3 * Mr);
+      return norm360(L0 + C);
+    }
+
+    function moonLongitude(jd) {
+      // Simplified Jean Meeus Lunar Theory (accurate to ~0.3 deg)
+      const T = (jd - 2451545.0) / 36525.0;
+      const Lp = norm360(218.3164477 + 481267.88123421 * T);
+      const D  = norm360(297.8501921 + 445267.1114034 * T) * DEG2RAD;
+      const M  = norm360(357.5291092 + 35999.0502909 * T) * DEG2RAD;
+      const Mp = norm360(134.9633964 + 477198.8675055 * T) * DEG2RAD;
+      const F  = norm360(93.2720950  + 483202.0175233 * T) * DEG2RAD;
+      const lon = Lp
+        + 6.288774 * Math.sin(Mp)
+        + 1.274027 * Math.sin(2 * D - Mp)
+        + 0.658314 * Math.sin(2 * D)
+        + 0.213618 * Math.sin(2 * Mp)
+        - 0.185116 * Math.sin(M)
+        - 0.114332 * Math.sin(2 * F)
+        + 0.058793 * Math.sin(2 * D - 2 * Mp)
+        + 0.057066 * Math.sin(2 * D - M - Mp)
+        + 0.053322 * Math.sin(2 * D + Mp)
+        + 0.045758 * Math.sin(2 * D - M);
+      return norm360(lon);
+    }
+
+    function geocentricPlanetLon(jd, L0, n, e, w, a) {
+      // Mean orbital elements J2000 for Earth vs target planet -> ecliptic geocentric lon
+      const d = jd - 2451545.0;
+      // Earth helio
+      const Me = norm360(357.5291 + 0.98560028 * d) * DEG2RAD;
+      const Le = norm360(100.4664 + 0.98564736 * d);
+      const Re = 1.00014 - 0.01671 * Math.cos(Me) - 0.00014 * Math.cos(2 * Me);
+      const lambdaE = (Le + 1.9146 * Math.sin(Me) + 0.0200 * Math.sin(2 * Me)) * DEG2RAD;
+      const xe = Re * Math.cos(lambdaE);
+      const ye = Re * Math.sin(lambdaE);
+
+      // Planet helio (2-body Kepler)
+      const Mp = norm360(L0 + n * d - w) * DEG2RAD;
+      let E = Mp;
+      for (let i = 0; i < 4; i++) E = Mp + e * Math.sin(E);
+      const xh = a * (Math.cos(E) - e);
+      const yh = a * Math.sqrt(1 - e * e) * Math.sin(E);
+      const wr = w * DEG2RAD;
+      const xp = xh * Math.cos(wr) - yh * Math.sin(wr);
+      const yp = xh * Math.sin(wr) + yh * Math.cos(wr);
+
+      return norm360(Math.atan2(yp - ye, xp - xe) * RAD2DEG);
+    }
+
+    function venusLongitude(jd) {
+      return geocentricPlanetLon(jd, 181.9798, 1.60213034, 0.006772, 131.5637, 0.723332);
+    }
+    function marsLongitude(jd) {
+      return geocentricPlanetLon(jd, 355.4330, 0.52403295, 0.093405, 336.0602, 1.523679);
+    }
+
+    function ascendantLongitude(jd, latDeg, lonDeg) {
+      const T = (jd - 2451545.0) / 36525.0;
+      const gmst = norm360(280.46061837 + 360.98564736629 * (jd - 2451545.0) + 0.000387933 * T * T);
+      const lst = norm360(gmst + lonDeg) * DEG2RAD;
+      const eps = 23.43929 * DEG2RAD;
+      const lat = latDeg * DEG2RAD;
+      const asc = Math.atan2(Math.cos(lst), -Math.sin(lst) * Math.cos(eps) - Math.tan(lat) * Math.sin(eps)) * RAD2DEG;
+      return norm360(asc);
+    }
+
+    function lonToSignInfo(lon) {
+      const norm = norm360(lon);
+      const idx = Math.floor(norm / 30);
+      const deg = Math.floor(norm % 30);
+      return { idx, deg, sign: SIGNS[idx], lon: norm };
+    }
+
+    function parseDateInput(dateStr, timeStr = '12:00') {
+      const [y, m, d] = (dateStr || '1996-08-15').split('-').map(Number);
+      const [hh, mm] = (timeStr || '12:00').split(':').map(Number);
+      const hourUtc = (hh + mm / 60) + 3; // Brazil UTC-3 reference
+      return { y, m, d, jd: julianDay(y, m, d, hourUtc) };
+    }
+
+    function computeNatal(dateStr, timeStr, noTime, capIdx = 0) {
+      const { jd } = parseDateInput(dateStr, noTime ? '12:00' : (timeStr || '12:00'));
+      const cap = CAPITALS[capIdx] || CAPITALS[0];
+      const sun = lonToSignInfo(sunLongitude(jd));
+      const moon = lonToSignInfo(moonLongitude(jd));
+      const venus = lonToSignInfo(venusLongitude(jd));
+      const mars = lonToSignInfo(marsLongitude(jd));
+      const asc = noTime ? null : lonToSignInfo(ascendantLongitude(jd, cap.lat, cap.lon));
+
+      const elemCounts = { Fogo: 0, Terra: 0, Ar: 0, 'Água': 0 };
+      const weights = [[sun, 3], [moon, 2], [venus, 2], [mars, 1]];
+      if (asc) weights.push([asc, 2]);
+      let total = 0;
+      weights.forEach(([p, w]) => { elemCounts[p.sign.element] += w; total += w; });
+      const elementsPct = {};
+      Object.keys(elemCounts).forEach(k => elementsPct[k] = Math.round((elemCounts[k] / total) * 100));
+
+      return { sun, moon, venus, mars, asc, elementsPct, city: cap.name };
+    }
+
+    function pairCompatibility(i, j) {
+      const a = SIGNS[i], b = SIGNS[j];
+      const ea = a.element, eb = b.element;
+      const diff = Math.min((i - j + 12) % 12, (j - i + 12) % 12);
+      let chem, comm, stab, aspect, hook, friction;
+      if (diff === 0) {
+        chem = 86; comm = 84; stab = 78;
+        aspect = 'Conjunção — Mesma Essência';
+        hook = 'Identificação imediata: vocês entendem as mesmas dores e qualidades sem precisar explicar tudo.';
+        friction = 'Os mesmos defeitos se amplificam: quando os dois travam ou disputam razão, o impasse cresce rápido.';
+      } else if (diff === 4) {
+        chem = 91; comm = 90; stab = 88;
+        aspect = 'Trígono — Mesmo Elemento';
+        hook = 'Fluidez natural: o ritmo emocional, o humor e a forma de demonstrar carinho conversam sem esforço.';
+        friction = 'Zona de conforto alta demais: pode faltar contraste para manter vocês fora do piloto automático.';
+      } else if (diff === 2) {
+        chem = 85; comm = 92; stab = 81;
+        aspect = 'Sextil — Elementos Amigos';
+        hook = 'Troca leve e estimulante: um desperta curiosidade no outro e a conversa rende por horas.';
+        friction = 'Risco de permanecer só na leveza superficial se ninguém der o passo de falar sobre vulnerabilidades.';
+      } else if (diff === 6) {
+        chem = 95; comm = 79; stab = 76;
+        aspect = 'Oposição — Opostos Complementares';
+        hook = 'Atração magnética rara: o que falta em um sobra no outro, gerando sensação imediata de encaixe.';
+        friction = 'Sem maturidade, a admiração vira cabo de guerra entre duas formas opostas de amar.';
+      } else if (diff === 3) {
+        chem = 80; comm = 66; stab = 63;
+        aspect = 'Quadratura — Tensão Criativa';
+        hook = 'Química elétrica e crescimento acelerado: essa combinação tira ambos da zona de conforto.';
+        friction = 'Choque direto de tempo e prioridade: um quer decidir agora enquanto o outro precisa de calma.';
+      } else if (diff === 5) {
+        chem = 74; comm = 68; stab = 67;
+        aspect = 'Quincúncio — Ajuste Fino';
+        hook = 'Curiosidade difícil de explicar: vocês pensam em lógicas diferentes, mas continuam intrigados.';
+        friction = 'Ruídos frequentes: o que soa como carinho para um pode parecer cobrança para o outro.';
+      } else {
+        chem = 76; comm = 72; stab = 71;
+        aspect = 'Semisextil — Vizinhos de Evolução';
+        hook = 'Contraste sutil que desperta interesse genuíno: um apresenta um novo ritmo de vida ao outro.';
+        friction = 'Pequenas diferenças de hábito exigem acordos práticos desde o início.';
+      }
+      const pk = [ea, eb].sort().join('+');
+      if (pk === 'Ar+Fogo') { chem = Math.min(98, chem + 3); comm = Math.min(97, comm + 2); }
+      else if (pk === 'Terra+Água') { stab = Math.min(97, stab + 5); }
+      else if (pk === 'Fogo+Terra') { stab = Math.max(58, stab - 2); chem = Math.min(96, chem + 1); }
+      else if (pk === 'Ar+Água') { comm = Math.max(60, comm - 2); }
+      const overall = Math.min(96, Math.round(chem * 0.36 + comm * 0.32 + stab * 0.32) + (i === j ? 1 : 0));
+      return {
+        a, b, aspect, chem, comm, stab, overall, hook, friction,
+        conquest: `Para equilibrar ${a.name} (${ea}) e ${b.name} (${eb}), valorize ${a.keywords[0].toLowerCase()} junto com ${b.keywords[2].toLowerCase()}. Evite cobrar do outro a reação exata do seu próprio elemento.`,
+        venusMars: `Na intimidade, ${a.name} busca ${a.keywords[1].toLowerCase()} e ${b.name} valoriza ${b.keywords[0].toLowerCase()}. Quando existe escuta sem pressa, a química (${chem}%) se sustenta muito além do começo.`,
+        verdict: overall >= 85
+          ? 'Altíssimo potencial de parceria duradoura — vale investir em rituais simples e diálogo franco.'
+          : overall >= 74
+            ? 'Boa química com ótimo aprendizado — funciona muito bem quando ambos respeitam o ritmo do outro.'
+            : 'Combinação intensa e desafiadora — exige acordos claros logo cedo para não virar ciclo de vai e volta.'
+      };
+    }
+
+    // =========================================================================
+    // TABS
+    // =========================================================================
+    function switchTab(tabId) {
+      state.activeTab = tabId;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabId));
+      ['sinastria', 'separacao', 'mapa', 'ano2027', 'luanum', 'oraculo', 'areavip'].forEach(t => {
+        $('tab-' + t).classList.toggle('hidden', t !== tabId);
+      });
+      if (tabId === 'areavip') renderVipArea();
+    }
+    document.querySelectorAll('.tab-btn').forEach(b => b.onclick = () => switchTab(b.dataset.tab));
+
+    // =========================================================================
+    // VIP LOCKED BLOCK HELPER
+    // =========================================================================
+    function lockedBlockHtml(title, desc, innerHtml) {
+      if (state.vip) {
+        return `<div class="vip-block"><div class="vip-block-inner">${innerHtml}</div></div>`;
+      }
+      return `<div class="vip-block">
+        <div class="vip-block-inner is-locked" aria-hidden="true">${innerHtml}</div>
+        <div class="vip-overlay">
+          <div class="lock-icon">🔒</div>
+          <h4>${title}</h4>
+          <p>${desc}</p>
+          <button type="button" class="btn btn-gold btn-sm" data-open-unlock="1">Desbloquear por R$ 19,90</button>
+        </div>
+      </div>`;
+    }
+
+    function wireUnlockButtons(root) {
+      root.querySelectorAll('[data-open-unlock]').forEach(btn => {
+        btn.onclick = () => openUnlockModal();
+      });
+    }
+
+    // =========================================================================
+    // STORIES CARD GENERATOR (1080x1920 PNG — viral Co-Star style!)
+    // =========================================================================
+    function downloadStoriesCard(spec) {
+      const W = 1080, H = 1920;
+      const c = document.createElement('canvas');
+      c.width = W; c.height = H;
+      const ctx = c.getContext('2d');
+
+      // Deep obsidian editorial background
+      ctx.fillStyle = '#14161F';
+      ctx.fillRect(0, 0, W, H);
+      ctx.strokeStyle = 'rgba(226,193,130,0.34)';
+      ctx.lineWidth = 3;
+      ctx.strokeRect(58, 58, W - 116, H - 116);
+
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#E2C182';
+      ctx.font = '700 28px "Plus Jakarta Sans", Arial, sans-serif';
+      ctx.fillText(spec.eyebrow.toUpperCase(), W / 2, 230);
+
+      ctx.fillStyle = '#F8F4EC';
+      ctx.font = '700 84px Georgia, serif';
+      wrapCanvasText(ctx, spec.title, W / 2, 390, 880, 96);
+
+      if (spec.bigMetric) {
+        ctx.beginPath();
+        ctx.arc(W / 2, 790, 175, 0, Math.PI * 2);
+        ctx.strokeStyle = '#E2C182';
+        ctx.lineWidth = 5;
+        ctx.stroke();
+        ctx.fillStyle = '#E2C182';
+        ctx.font = '700 132px Georgia, serif';
+        ctx.fillText(spec.bigMetric, W / 2, 825);
+        ctx.fillStyle = '#D8D1C5';
+        ctx.font = '600 28px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText(spec.metricLabel.toUpperCase(), W / 2, 885);
+      }
+
+      ctx.fillStyle = '#F8F4EC';
+      ctx.font = 'italic 500 50px Georgia, serif';
+      wrapCanvasText(ctx, spec.quote, W / 2, spec.bigMetric ? 1140 : 880, 840, 68);
+
+      if (spec.metaLine) {
+        ctx.fillStyle = '#E2C182';
+        ctx.font = '600 32px "Plus Jakarta Sans", Arial, sans-serif';
+        ctx.fillText(spec.metaLine, W / 2, 1490);
+      }
+
+      ctx.fillStyle = '#9C968B';
+      ctx.font = '600 28px "Plus Jakarta Sans", Arial, sans-serif';
+      ctx.fillText(`Faça o seu grátis em ${CONFIG.domainDisplay}`, W / 2, 1765);
+
+      const a = document.createElement('a');
+      a.download = spec.filename || 'vinculo-astral-stories.png';
+      a.href = c.toDataURL('image/png');
+      a.click();
+      showToast('Card pronto para Stories baixado!');
+    }
+
+    function wrapCanvasText(ctx, text, x, y, maxW, lineH) {
+      const words = (text || '').split(' ');
+      let line = '';
+      let cy = y;
+      for (let i = 0; i < words.length; i++) {
+        const test = line ? line + ' ' + words[i] : words[i];
+        if (ctx.measureText(test).width > maxW && line) {
+          ctx.fillText(line, x, cy);
+          line = words[i];
+          cy += lineH;
+        } else {
+          line = test;
+        }
+      }
+      if (line) ctx.fillText(line, x, cy);
+    }
+
+    // =========================================================================
+    // TAB 1: SYNASTRY
+    // =========================================================================
+    function renderSynastry(skipDelay = false) {
+      const nA = ($('sNameA').value || 'Pessoa 1').trim();
+      const nB = ($('sNameB').value || 'Pessoa 2').trim();
+      const dA = $('sDateA').value;
+      const dB = $('sDateB').value;
+      const bond = $('sBond').value;
+      if (!dA || !dB) return;
+
+      const natalA = computeNatal(dA, '12:00', true, 0);
+      const natalB = computeNatal(dB, '12:00', true, 0);
+      const compat = pairCompatibility(natalA.sun.idx, natalB.sun.idx);
+      state.lastSynastry = { nA, nB, dA, dB, bond, natalA, natalB, compat };
+
+      const show = () => {
+        $('synastryLoader').classList.add('hidden');
+        const box = $('synastryResult');
+        box.classList.remove('hidden');
+        box.innerHTML = `
+          <div class="score-hero">
+            <div class="score-ring">
+              <div class="num">${compat.overall}%</div>
+              <div class="lbl">Índice do Vínculo</div>
+            </div>
+            <div class="score-meta">
+              <span class="score-aspect">${compat.aspect} • ${bond}</span>
+              <h3>${nA} (${compat.a.symbol} ${compat.a.name}) + ${nB} (${compat.b.symbol} ${compat.b.name})</h3>
+              <p>${compat.hook}</p>
+              <div class="metric-bars">
+                <div>
+                  <div class="m-bar-head"><span>Química</span><span>${compat.chem}%</span></div>
+                  <div class="m-track"><div class="m-fill" style="width:${compat.chem}%"></div></div>
+                </div>
+                <div>
+                  <div class="m-bar-head"><span>Comunicação</span><span>${compat.comm}%</span></div>
+                  <div class="m-track"><div class="m-fill" style="width:${compat.comm}%"></div></div>
+                </div>
+                <div>
+                  <div class="m-bar-head"><span>Estabilidade</span><span>${compat.stab}%</span></div>
+                  <div class="m-track"><div class="m-fill" style="width:${compat.stab}%"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-grid">
+            <div class="info-card">
+              <h4>Posicionamentos Reais Calculados</h4>
+              <p><strong>${nA}:</strong> Sol em ${compat.a.name}, Lua em ${natalA.moon.sign.name}, Vênus em ${natalA.venus.sign.name}.</p>
+              <p style="margin-top:8px;"><strong>${nB}:</strong> Sol em ${compat.b.name}, Lua em ${natalB.moon.sign.name}, Vênus em ${natalB.venus.sign.name}.</p>
+            </div>
+            <div class="info-card">
+              <h4>Elementos em Jogo</h4>
+              <p><strong>${compat.a.element} × ${compat.b.element}:</strong> ${ELEMENTS[compat.a.element].short} Encontra ${ELEMENTS[compat.b.element].short.toLowerCase()}</p>
+            </div>
+          </div>
+
+          ${lockedBlockHtml(
+            'Dossiê Profundo do Casal Bloqueado',
+            'Libere os atritos ocultos, o manual prático de conquista, a dinâmica Vênus × Marte e o veredito de longo prazo para esta combinação.',
+            `<div class="info-grid">
+              <div class="info-card"><h4>Onde Moram os Atritos Ocultos</h4><p>${compat.friction}</p></div>
+              <div class="info-card"><h4>Como Conquistar &amp; Equilibrar</h4><p>${compat.conquest}</p></div>
+              <div class="info-card"><h4>Dinâmica Vênus × Marte</h4><p>${compat.venusMars}</p></div>
+              <div class="info-card"><h4>Veredito de Longo Prazo</h4><p>${compat.verdict}</p></div>
+            </div>`
+          )}
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-outline" id="saveSynastryBtn">Salvar em Meus Mapas</button>
+            <button type="button" class="btn btn-primary" id="storySynastryBtn">Baixar Card pros Stories (1080×1920)</button>
+          </div>
+        `;
+        wireUnlockButtons(box);
+        $('saveSynastryBtn').onclick = () => saveMapEntry({
+          kind: 'sinastria',
+          title: `${nA} (${compat.a.name}) + ${nB} (${compat.b.name})`,
+          sub: `${compat.overall}% • ${bond}`,
+          payload: { nA, nB, dA, dB, bond }
+        });
+        $('storySynastryBtn').onclick = () => downloadStoriesCard({
+          eyebrow: 'Vínculo Astral • Sinastria Real',
+          title: `${compat.a.symbol} ${compat.a.name} + ${compat.b.symbol} ${compat.b.name}`,
+          bigMetric: `${compat.overall}%`,
+          metricLabel: `Química ${compat.chem}% • Estabilidade ${compat.stab}%`,
+          quote: `“${compat.hook}”`,
+          metaLine: `${nA} & ${nB} • ${bond}`,
+          filename: `vinculo-astral-${compat.a.slug}-${compat.b.slug}.png`
+        });
+      };
+
+      if (skipDelay) { show(); return; }
+      $('synastryResult').classList.add('hidden');
+      $('synastryLoader').classList.remove('hidden');
+      const msgs = ['Calculando Sol, Lua e Vênus reais...', 'Cruzando geometria de aspectos (144 pares)...', 'Montando leitura do vínculo...'];
+      let mi = 0;
+      $('synastryLoaderText').textContent = msgs[0];
+      const timer = setInterval(() => {
+        mi++;
+        if (mi < msgs.length) $('synastryLoaderText').textContent = msgs[mi];
+      }, 360);
+      setTimeout(() => { clearInterval(timer); show(); }, 1050);
+    }
+
+    $('synastryForm').addEventListener('submit', e => { e.preventDefault(); renderSynastry(false); });
+
+    // =========================================================================
+    // TAB 2: RADAR DE SEPARAÇÃO / PÓS-TÉRMINO
+    // =========================================================================
+    function populateSignSelect(id, defaultIdx) {
+      const sel = $(id);
+      sel.innerHTML = SIGNS.map(s => `<option value="${s.id}" ${s.id === defaultIdx ? 'selected' : ''}>${s.symbol} ${s.name} (${s.element})</option>`).join('');
+    }
+
+    function renderBreakup() {
+      const exIdx = Number($('bSignEx').value);
+      const meIdx = Number($('bSignMe').value);
+      const moment = $('bMoment').value;
+      const ex = SIGNS[exIdx];
+      const me = SIGNS[meIdx];
+      const br = ex.breakup;
+      const elInfo = ELEMENTS[ex.element];
+      const box = $('breakupResult');
+      box.classList.remove('hidden');
+
+      box.innerHTML = `
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>Como ${ex.symbol} ${ex.name} reage (${moment})</h4>
+            <p>${br.first_7_days}</p>
+            <p style="margin-top:10px;"><strong>Dinâmica de ${ex.element}:</strong> ${elInfo.breakup}</p>
+          </div>
+          <div class="info-card">
+            <h4>Termômetro Emocional de ${ex.name}</h4>
+            <div style="display:flex;flex-direction:column;gap:14px;margin-top:8px;">
+              <div>
+                <div class="m-bar-head"><span>Orgulho / Defesa</span><span>${br.pride}%</span></div>
+                <div class="m-track-light"><div class="m-fill-terra" style="width:${br.pride}%"></div></div>
+              </div>
+              <div>
+                <div class="m-bar-head"><span>Saudade / Memória</span><span>${br.nostalgia}%</span></div>
+                <div class="m-track-light"><div class="m-fill-gold" style="width:${br.nostalgia}%"></div></div>
+              </div>
+              <div>
+                <div class="m-bar-head"><span>Abertura para Diálogo / Retorno</span><span>${br.return_chance}%</span></div>
+                <div class="m-track-light"><div class="m-fill-sage" style="width:${br.return_chance}%"></div></div>
+              </div>
+            </div>
+            <p style="margin-top:14px;color:var(--terra);font-weight:600;">⚠ Erro nº 1: ${br.never_text}</p>
+          </div>
+        </div>
+
+        ${lockedBlockHtml(
+          'Guia Completo Pós-Término Bloqueado',
+          `Destrave sinais reais de volta × porta fechada, 3 mensagens maduras prontas para ${ex.name} e orientação de fechamento de ciclo para ${me.name}.`,
+          `<div class="info-grid">
+            <div class="info-card"><h4>Orgulho × Saudade na Prática</h4><p>${br.pride_vs_nostalgia}</p></div>
+            <div class="info-card"><h4>Sinais Reais de Volta × Porta Fechada</h4>
+              <p><strong>Sinais de abertura:</strong> ${br.signs_return}</p>
+              <p style="margin-top:8px;"><strong>Porta fechada:</strong> ${br.signs_closed}</p>
+            </div>
+            <div class="info-card"><h4>3 Mensagens Maduras (Sem Humilhação)</h4><ul>${br.mature_texts.map(m => `<li>“${m}”</li>`).join('')}</ul></div>
+            <div class="info-card"><h4>Fechamento de Ciclo (${me.name} × ${ex.name})</h4><p>${br.closure_tip}</p><p style="margin-top:8px;"><strong>Seu elemento (${me.element}):</strong> ${ELEMENTS[me.element].heal}</p></div>
+          </div>`
+        )}
+      `;
+      wireUnlockButtons(box);
+    }
+    $('calcBreakupBtn').onclick = renderBreakup;
+
+    // =========================================================================
+    // TAB 3: NATAL CHART + DYNAMIC SVG ZODIAC WHEEL
+    // =========================================================================
+    function buildZodiacWheelSvg(natal) {
+      const cx = 160, cy = 160, rOut = 148, rMid = 116, rIn = 82;
+      let segs = '';
+      for (let i = 0; i < 12; i++) {
+        const a1 = (i * 30 - 90) * DEG2RAD;
+        const a2 = ((i + 1) * 30 - 90) * DEG2RAD;
+        const x1 = cx + Math.cos(a1) * rMid, y1 = cy + Math.sin(a1) * rMid;
+        const x2 = cx + Math.cos(a1) * rOut, y2 = cy + Math.sin(a1) * rOut;
+        const am = ((i + 0.5) * 30 - 90) * DEG2RAD;
+        const tx = cx + Math.cos(am) * ((rOut + rMid) / 2);
+        const ty = cy + Math.sin(am) * ((rOut + rMid) / 2) + 5;
+        segs += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="rgba(226,193,130,0.35)" stroke-width="1"/>`;
+        segs += `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="middle" fill="#E2C182" font-size="14">${SIGNS[i].symbol}</text>`;
+      }
+      const planets = [
+        { lbl: '☉', lon: natal.sun.lon, col: '#F2C97D' },
+        { lbl: '☽', lon: natal.moon.lon, col: '#F8F4EC' },
+        { lbl: '♀', lon: natal.venus.lon, col: '#E39A8E' },
+        { lbl: '♂', lon: natal.mars.lon, col: '#B5584A' },
+      ];
+      if (natal.asc) planets.push({ lbl: 'ASC', lon: natal.asc.lon, col: '#8AB8A0' });
+      let markers = '';
+      planets.forEach((p, idx) => {
+        const ang = (p.lon - 90) * DEG2RAD;
+        const rad = rIn + (idx % 2 === 0 ? 14 : -4);
+        const px = cx + Math.cos(ang) * rad;
+        const py = cy + Math.sin(ang) * rad;
+        markers += `<circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="${p.lbl === 'ASC' ? 14 : 11}" fill="#14161F" stroke="${p.col}" stroke-width="2"/>`;
+        markers += `<text x="${px.toFixed(1)}" y="${(py + 4).toFixed(1)}" text-anchor="middle" fill="${p.col}" font-size="${p.lbl === 'ASC' ? 8 : 11}" font-weight="700">${p.lbl}</text>`;
+      });
+      return `<svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="${cx}" cy="${cy}" r="${rOut}" fill="none" stroke="#E2C182" stroke-width="1.5" stroke-opacity="0.7"/>
+        <circle cx="${cx}" cy="${cy}" r="${rMid}" fill="none" stroke="#E2C182" stroke-width="1.2" stroke-opacity="0.45"/>
+        <circle cx="${cx}" cy="${cy}" r="${rIn - 18}" fill="rgba(226,193,130,0.06)" stroke="rgba(226,193,130,0.28)" stroke-width="1"/>
+        ${segs}
+        ${markers}
+        <text x="${cx}" y="${cy + 5}" text-anchor="middle" fill="#E2C182" font-size="11" font-weight="700" letter-spacing="2">MAPA</text>
+      </svg>`;
+    }
+
+    function renderNatal() {
+      const name = ($('nName').value || 'Você').trim();
+      const dateStr = $('nDate').value;
+      const noTime = $('nNoTime').checked;
+      const timeStr = $('nTime').value;
+      const capIdx = Number($('nCity').value || 0);
+      if (!dateStr) return;
+
+      const natal = computeNatal(dateStr, timeStr, noTime, capIdx);
+      state.lastNatal = { name, dateStr, timeStr, noTime, capIdx, natal };
+      const elEntries = Object.entries(natal.elementsPct);
+
+      const box = $('natalResult');
+      box.classList.remove('hidden');
+      box.innerHTML = `
+        <div class="natal-grid">
+          <div class="wheel-box">
+            ${buildZodiacWheelSvg(natal)}
+            <div style="font-size:0.78rem;color:#D8D1C5;margin-top:8px;">☉ Sol • ☽ Lua • ♀ Vênus • ♂ Marte ${natal.asc ? '• ASC Ascendente' : ''}</div>
+            <div style="font-size:0.72rem;color:var(--gold-light);margin-top:4px;">${natal.city}</div>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div class="placements-grid">
+              <div class="placement-card">
+                <div class="ptag">☉ Sol (Essência)</div>
+                <div class="pname">${natal.sun.sign.symbol} ${natal.sun.sign.name} (${natal.sun.deg}°)</div>
+                <div class="pdesc">${natal.sun.sign.keywords.join(' • ')}</div>
+              </div>
+              <div class="placement-card">
+                <div class="ptag">☽ Lua (Emoção)</div>
+                <div class="pname">${natal.moon.sign.symbol} ${natal.moon.sign.name} (${natal.moon.deg}°)</div>
+                <div class="pdesc">Necessidade íntima de ${ELEMENTS[natal.moon.sign.element].short.toLowerCase()}</div>
+              </div>
+              <div class="placement-card">
+                <div class="ptag">♀ Vênus (Amor)</div>
+                <div class="pname">${natal.venus.sign.symbol} ${natal.venus.sign.name} (${natal.venus.deg}°)</div>
+                <div class="pdesc">${natal.venus.sign.venus_style}</div>
+              </div>
+              <div class="placement-card">
+                <div class="ptag">${natal.asc ? '↑ Ascendente' : '♂ Marte (Desejo)'}</div>
+                <div class="pname">${natal.asc ? `${natal.asc.sign.symbol} ${natal.asc.sign.name} (${natal.asc.deg}°)` : `${natal.mars.sign.symbol} ${natal.mars.sign.name} (${natal.mars.deg}°)`}</div>
+                <div class="pdesc">${natal.asc ? `Primeira impressão de ${natal.asc.sign.keywords[0].toLowerCase()} e ${natal.asc.sign.keywords[1].toLowerCase()}.` : natal.mars.sign.mars_style}</div>
+              </div>
+            </div>
+            <div class="info-card">
+              <h4>Balanço dos 4 Elementos</h4>
+              <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;">
+                ${elEntries.map(([el, pct]) => `
+                  <div>
+                    <div class="m-bar-head"><span>${el}</span><span>${pct}%</span></div>
+                    <div class="m-track-light"><div style="height:100%;width:${pct}%;background:${ELEMENTS[el].color};border-radius:999px;"></div></div>
+                  </div>`).join('')}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h4>Leitura Psicológica Principal (Estilo The Pattern)</h4>
+          <p>${natal.sun.sign.love_essence} Combinado com a Lua em <strong>${natal.moon.sign.name}</strong>, você busca segurança através de <em>${ELEMENTS[natal.moon.sign.element].short.toLowerCase()}</em></p>
+        </div>
+
+        ${lockedBlockHtml(
+          'Camada Oculta do Mapa Bloqueada',
+          'Desbloqueie seu padrão de repetição afetiva, estilo de Marte na intimidade e foco de carreira para 2027.',
+          `<div class="info-grid">
+            <div class="info-card"><h4>Padrão de Repetição (Sombra)</h4><p>${natal.sun.sign.shadow_pattern}</p></div>
+            <div class="info-card"><h4>Marte &amp; Conflito (${natal.mars.sign.name})</h4><p>${natal.mars.sign.mars_style}</p></div>
+            <div class="info-card"><h4>Como Você Ama de Verdade</h4><p>${natal.venus.sign.how_to_conquer}</p></div>
+            <div class="info-card"><h4>Direção de Carreira 2027</h4><p>${natal.sun.sign.career_2027}</p></div>
+          </div>`
+        )}
+
+        <div class="result-actions">
+          <button type="button" class="btn btn-outline" id="saveNatalBtn">Salvar em Meus Mapas</button>
+          <button type="button" class="btn btn-primary" id="storyNatalBtn">Baixar Card Astral (Stories)</button>
+        </div>
+      `;
+      wireUnlockButtons(box);
+      $('saveNatalBtn').onclick = () => saveMapEntry({
+        kind: 'mapa',
+        title: `Mapa de ${name} (${natal.sun.sign.name})`,
+        sub: `Lua ${natal.moon.sign.name} • Vênus ${natal.venus.sign.name}`,
+        payload: { name, dateStr, timeStr, noTime, capIdx }
+      });
+      $('storyNatalBtn').onclick = () => downloadStoriesCard({
+        eyebrow: 'Vínculo Astral • Meu Mapa',
+        title: `${name}`,
+        bigMetric: natal.sun.sign.symbol,
+        metricLabel: `Sol ${natal.sun.sign.name} • Lua ${natal.moon.sign.name}`,
+        quote: `Vênus em ${natal.venus.sign.name}${natal.asc ? ` • Ascendente em ${natal.asc.sign.name}` : ''}`,
+        metaLine: natal.sun.sign.keywords.join(' • '),
+        filename: `mapa-astral-${natal.sun.sign.slug}.png`
+      });
+    }
+    $('natalForm').addEventListener('submit', e => { e.preventDefault(); renderNatal(); });
+    $('nNoTime').onchange = () => { $('nTime').disabled = $('nNoTime').checked; };
+
+    // =========================================================================
+    // TAB 4: FORECAST 2027
+    // =========================================================================
+    function init2027() {
+      $('retroGrid2027').innerHTML = DATA.mercuryRetro2027.map(r => `
+        <div class="cal-item">
+          <div class="cdates">☿ Mercúrio Retrógrado</div>
+          <div class="ctitle">${r.dates} (${r.signs})</div>
+          <div class="ctip">${r.tip}</div>
+        </div>
+      `).join('');
+      const grid = $('signs2027Grid');
+      grid.innerHTML = SIGNS.map(s => `<button type="button" class="sign-chip ${s.id === state.selected2027 ? 'active' : ''}" data-s27="${s.id}"><span class="sym">${s.symbol}</span><span class="nm">${s.name}</span></button>`).join('');
+      grid.querySelectorAll('[data-s27]').forEach(btn => {
+        btn.onclick = () => {
+          state.selected2027 = Number(btn.dataset.s27);
+          grid.querySelectorAll('.sign-chip').forEach(c => c.classList.toggle('active', Number(c.dataset.s27) === state.selected2027));
+          render2027();
+        };
+      });
+      render2027();
+    }
+
+    function render2027() {
+      const s = SIGNS[state.selected2027];
+      const f = s.forecast_2027;
+      const box = $('forecast2027Result');
+      box.innerHTML = `
+        <div class="info-grid">
+          <div class="info-card">
+            <h4>${s.symbol} ${s.name} em 2027 • Tema Central</h4>
+            <p style="font-family:var(--serif);font-size:1.55rem;color:var(--ink);line-height:1.18;margin-bottom:8px;">${f.theme}</p>
+            <p><strong>Melhor janela:</strong> ${f.best_quarter}</p>
+          </div>
+          <div class="info-card">
+            <h4>Principal Alerta do Ano</h4>
+            <p>${f.main_alert}</p>
+            <p style="margin-top:8px;"><strong>Amor (prévia):</strong> ${f.love}</p>
+          </div>
+        </div>
+        ${lockedBlockHtml(
+          `Almanaque 2027 de ${s.name} Bloqueado`,
+          'Libere previsão financeira completa e o guia prático mês a mês (Janeiro a Dezembro de 2027) para todos os 12 signos.',
+          `<div class="info-card" style="margin-bottom:14px;"><h4>Dinheiro &amp; Carreira 2027</h4><p>${f.money}</p></div>
+           <div class="months-grid">${f.months.map((m, i) => `<div class="month-card"><strong>${MONTHS_PT[i]}</strong>${m}</div>`).join('')}</div>`
+        )}
+      `;
+      wireUnlockButtons(box);
+    }
+
+    // =========================================================================
+    // TAB 5: DAILY ORACLE
+    // =========================================================================
+    function initOracle() {
+      const grid = $('signsOracleGrid');
+      grid.innerHTML = SIGNS.map(s => `<button type="button" class="sign-chip ${s.id === state.selectedOracle ? 'active' : ''}" data-so="${s.id}"><span class="sym">${s.symbol}</span><span class="nm">${s.name}</span></button>`).join('');
+      grid.querySelectorAll('[data-so]').forEach(btn => {
+        btn.onclick = () => {
+          state.selectedOracle = Number(btn.dataset.so);
+          grid.querySelectorAll('.sign-chip').forEach(c => c.classList.toggle('active', Number(c.dataset.so) === state.selectedOracle));
+          renderOracle();
+        };
+      });
+      renderOracle();
+    }
+
+    function renderOracle() {
+      const now = new Date();
+      const dayKey = now.getDate() + now.getMonth() * 31;
+      const idx = (dayKey + state.selectedOracle) % DATA.oracles.length;
+      const s = SIGNS[state.selectedOracle];
+      $('oracleDateLabel').textContent = now.toLocaleDateString('pt-BR', { weekday: 'long', day: '2-digit', month: 'long' }) + ' • ' + s.symbol + ' ' + s.name;
+      $('oracleQuote').textContent = `“${DATA.oracles[idx]}”`;
+      $('oracleSignMeta').textContent = `Foco do dia: ${s.keywords[dayKey % s.keywords.length]}`;
+    }
+
+    $('downloadOracleBtn').onclick = () => {
+      const s = SIGNS[state.selectedOracle];
+      downloadStoriesCard({
+        eyebrow: `Oráculo do Dia • ${s.symbol} ${s.name}`,
+        title: s.name,
+        bigMetric: '',
+        metricLabel: '',
+        quote: $('oracleQuote').textContent,
+        metaLine: $('oracleSignMeta').textContent,
+        filename: `oraculo-${s.slug}.png`
+      });
+    };
+
+    // =========================================================================
+    // SAVED MAPS (localStorage)
+    // =========================================================================
+    function loadSaved() {
+      try { return JSON.parse(localStorage.getItem(CONFIG.savedStorageKey) || '[]'); }
+      catch { return []; }
+    }
+    function updateSavedBadge() {
+      const n = loadSaved().length;
+      $('savedBadge').textContent = n > 0 ? String(n) : '';
+    }
+    function saveMapEntry(entry) {
+      const list = loadSaved();
+      list.unshift({ ...entry, id: 'm_' + Date.now() });
+      while (list.length > 12) list.pop();
+      try { localStorage.setItem(CONFIG.savedStorageKey, JSON.stringify(list)); } catch {}
+      updateSavedBadge();
+      showToast('Salvo em Meus Mapas!');
+    }
+    function openSavedModal() {
+      const list = loadSaved();
+      const box = $('savedListContainer');
+      if (!list.length) {
+        box.innerHTML = `<div style="text-align:center;padding:24px;color:var(--ink-muted);">Nenhum mapa salvo ainda. Calcule uma sinastria ou seu mapa astral e clique em <strong>Salvar</strong>.</div>`;
+      } else {
+        box.innerHTML = list.map(it => `
+          <div class="saved-item">
+            <div>
+              <strong style="font-size:0.9rem;">${it.title}</strong>
+              <div style="font-size:0.78rem;color:var(--ink-muted);">${it.sub}</div>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <button type="button" class="btn btn-outline btn-sm" data-open-map="${it.id}">Abrir</button>
+              <button type="button" class="btn btn-outline btn-sm" data-del-map="${it.id}" style="color:var(--terra);">✕</button>
+            </div>
+          </div>`).join('');
+        box.querySelectorAll('[data-open-map]').forEach(b => b.onclick = () => {
+          const item = loadSaved().find(x => x.id === b.dataset.openMap);
+          if (!item) return;
+          $('savedModal').classList.remove('open');
+          if (item.kind === 'sinastria') {
+            $('sNameA').value = item.payload.nA;
+            $('sNameB').value = item.payload.nB;
+            $('sDateA').value = item.payload.dA;
+            $('sDateB').value = item.payload.dB;
+            $('sBond').value = item.payload.bond;
+            switchTab('sinastria');
+            renderSynastry(true);
+          } else {
+            $('nName').value = item.payload.name;
+            $('nDate').value = item.payload.dateStr;
+            $('nTime').value = item.payload.timeStr;
+            $('nNoTime').checked = item.payload.noTime;
+            $('nCity').value = item.payload.capIdx;
+            switchTab('mapa');
+            renderNatal();
+          }
+        });
+        box.querySelectorAll('[data-del-map]').forEach(b => b.onclick = () => {
+          const next = loadSaved().filter(x => x.id !== b.dataset.delMap);
+          localStorage.setItem(CONFIG.savedStorageKey, JSON.stringify(next));
+          updateSavedBadge();
+          openSavedModal();
+        });
+      }
+      $('savedModal').classList.add('open');
+    }
+
+    // Modals & VIP code
+    function openUnlockModal() { $('vipError').textContent = ''; $('unlockModal').classList.add('open'); }
+    $('promoUnlockBtn').onclick = openUnlockModal;
+    $('headerCtaBtn').onclick = openUnlockModal;
+    $('headerMemberBtn').onclick = openUnlockModal;
+    $('offerBandCtaBtn').onclick = openUnlockModal;
+    $('offerMemberBtn').onclick = openUnlockModal;
+    $('closeUnlockBtn').onclick = () => $('unlockModal').classList.remove('open');
+    $('unlockModal').onclick = e => { if (e.target.id === 'unlockModal') $('unlockModal').classList.remove('open'); };
+    $('openSavedBtn').onclick = openSavedModal;
+    $('closeSavedBtn').onclick = () => $('savedModal').classList.remove('open');
+    $('savedModal').onclick = e => { if (e.target.id === 'savedModal') $('savedModal').classList.remove('open'); };
+
+    $('vipForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const val = ($('vipInput').value || '').trim().toUpperCase();
+      if (val === CONFIG.vipCode) {
+        state.vip = true;
+        try { localStorage.setItem(CONFIG.vipStorageKey, CONFIG.vipCode); } catch {}
+        $('unlockModal').classList.remove('open');
+        syncVipUi();
+        if (state.lastSynastry) renderSynastry(true);
+        renderBreakup();
+        if (state.lastNatal) renderNatal();
+        render2027();
+        showToast('Acesso Total VIP liberado!');
+      } else {
+        $('vipError').textContent = 'Código inválido. Confira seu acesso na Área de Membros.';
+      }
+    });
+
+    // =========================================================================
+    // TAB 6: MOON PHASE COMPATIBILITY + PYTHAGOREAN NUMEROLOGY + CHINESE ZODIAC
+    // =========================================================================
+    function getMoonPhaseInfo(dateStr) {
+      const { jd } = parseDateInput(dateStr, '12:00');
+      const angle = norm360(moonLongitude(jd) - sunLongitude(jd));
+      const illum = Math.round(((1 - Math.cos(angle * DEG2RAD)) / 2) * 100);
+      const phaseObj = DATA.moonPhases.find(p => angle >= p.range[0] && angle < p.range[1]) || DATA.moonPhases[0];
+      return { angle, illum, name: phaseObj.name, desc: phaseObj.desc };
+    }
+
+    function buildMoonSvg(angleDeg) {
+      // Visually accurate illuminated disc SVG (0=new, 90=first qtr, 180=full, 270=last qtr)
+      const rad = angleDeg * DEG2RAD;
+      const waxing = angleDeg <= 180;
+      const cx = 60, cy = 60, r = 52;
+      const rx = Math.abs(Math.cos(rad)) * r;
+      const litSweep = waxing ? 1 : 0;
+      const termSweep = angleDeg < 90 || angleDeg > 270 ? (waxing ? 0 : 1) : (waxing ? 1 : 0);
+      let d;
+      if (angleDeg < 3 || angleDeg > 357) {
+        d = ''; // New moon dark
+      } else if (Math.abs(angleDeg - 180) < 3) {
+        return `<svg class="moon-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="60" r="52" fill="#F2E7CF" stroke="#E2C182" stroke-width="2"/><circle cx="44" cy="46" r="8" fill="#E3D4B3" opacity="0.5"/><circle cx="75" cy="70" r="11" fill="#E3D4B3" opacity="0.45"/><circle cx="68" cy="36" r="5" fill="#E3D4B3" opacity="0.4"/></svg>`;
+      } else {
+        d = `M ${cx} ${cy - r} A ${r} ${r} 0 0 ${litSweep} ${cx} ${cy + r} A ${rx.toFixed(1)} ${r} 0 0 ${termSweep} ${cx} ${cy - r} Z`;
+      }
+      return `<svg class="moon-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="60" cy="60" r="52" fill="#232635" stroke="#E2C182" stroke-width="1.8" stroke-opacity="0.7"/>
+        ${d ? `<path d="${d}" fill="#F2E7CF"/>` : ''}
+      </svg>`;
+    }
+
+    function reduceNumber(n, keepMaster = true) {
+      let val = n;
+      while (val > 9) {
+        if (keepMaster && (val === 11 || val === 22 || val === 33)) return val;
+        val = String(val).split('').reduce((a, b) => a + Number(b), 0);
+      }
+      return val;
+    }
+
+    function computeNumerology(dateStr) {
+      const [y, m, d] = (dateStr || '1996-08-15').split('-').map(Number);
+      const sumAll = String(y).split('').concat(String(m).split(''), String(d).split('')).reduce((a, b) => a + Number(b), 0);
+      const lifePath = reduceNumber(sumAll, true);
+      // Personal year 2027 = day + month + (2+0+2+7=11)
+      const py2027 = reduceNumber(d + m + 11, false);
+      const chineseIdx = ((y - 1900) % 12 + 12) % 12;
+      const chineseElems = ['Metal','Metal','Água','Água','Madeira','Madeira','Fogo','Fogo','Terra','Terra'];
+      const chineseElem = chineseElems[((y - 1900) % 10 + 10) % 10];
+      return {
+        lifePath,
+        lpInfo: DATA.numerologyLifePath[lifePath] || DATA.numerologyLifePath[1],
+        py2027,
+        pyText: DATA.personalYear2027[py2027] || DATA.personalYear2027[1],
+        chinese: DATA.chineseZodiac[chineseIdx],
+        chineseElem
+      };
+    }
+
+    function renderLuaNum() {
+      const dA = $('lnDateA').value || '1996-08-15';
+      const dB = $('lnDateB').value || '1995-11-04';
+      const moonA = getMoonPhaseInfo(dA);
+      const moonB = getMoonPhaseInfo(dB);
+      const diffSum = Math.abs(100 - (moonA.illum + moonB.illum));
+      const moonScore = Math.max(66, Math.min(98, Math.round(98 - diffSum * 0.34)));
+      const numA = computeNumerology(dA);
+      state.lastLuaNum = { dA, dB, moonA, moonB, moonScore, numA };
+
+      const box = $('luaNumResult');
+      box.innerHTML = `
+        <div class="moon-duo">
+          <div class="moon-card-inner">
+            ${buildMoonSvg(moonA.angle)}
+            <div class="moon-phase-name">${moonA.name}</div>
+            <div style="font-size:0.78rem;color:#E2C182;font-weight:700;">Pessoa 1 • ${moonA.illum}% iluminada</div>
+            <div class="moon-sub">${moonA.desc}</div>
+          </div>
+          <div>
+            <div class="moon-center-score">
+              <div class="mnum">${moonScore}%</div>
+              <div class="mlbl">Encaixe Lunar</div>
+            </div>
+          </div>
+          <div class="moon-card-inner">
+            ${buildMoonSvg(moonB.angle)}
+            <div class="moon-phase-name">${moonB.name}</div>
+            <div style="font-size:0.78rem;color:#E2C182;font-weight:700;">Pessoa 2 • ${moonB.illum}% iluminada</div>
+            <div class="moon-sub">${moonB.desc}</div>
+          </div>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="num-head-row">
+              <div class="num-badge-big">${numA.lifePath}</div>
+              <div>
+                <h4 style="margin-bottom:2px;">Caminho de Vida • Numerologia</h4>
+                <div class="serif" style="font-size:1.55rem;font-weight:700;color:var(--ink);line-height:1.1;">${numA.lpInfo.title}</div>
+              </div>
+            </div>
+            <p>${numA.lpInfo.essence}</p>
+            <p style="margin-top:8px;"><strong>No amor:</strong> ${numA.lpInfo.love}</p>
+          </div>
+          <div class="info-card">
+            <h4>Zodíaco Chinês (Pessoa 1)</h4>
+            <div class="serif" style="font-size:2rem;font-weight:700;color:var(--ink);margin-bottom:6px;">${numA.chinese.animal} de ${numA.chineseElem}</div>
+            <p>${numA.chinese.love}</p>
+            <p style="margin-top:8px;"><strong>Melhores afinidades:</strong> ${numA.chinese.match}</p>
+          </div>
+        </div>
+
+        ${lockedBlockHtml(
+          'Ano Pessoal 2027 &amp; Desafios Bloqueados',
+          'Descubra a vibração exata do seu Ano Pessoal 2027 na numerologia, seu desafio oculto e como alinhar decisões afetivas.',
+          `<div class="info-grid">
+            <div class="info-card"><h4>Ano Pessoal ${numA.py2027} em 2027</h4><p>${numA.pyText}</p></div>
+            <div class="info-card"><h4>Desafio Emocional (Número ${numA.lifePath})</h4><p>${numA.lpInfo.challenge}</p><p style="margin-top:8px;"><strong>Conselho:</strong> ${numA.lpInfo.advice}</p></div>
+          </div>`
+        )}
+
+        <div class="result-actions">
+          <span style="font-size:0.84rem;color:var(--ink-muted);">Soma de iluminação das duas luas: <strong>${moonA.illum + moonB.illum}%</strong></span>
+          <button type="button" class="btn btn-primary" id="storyMoonBtn">Baixar Card das Luas (Stories)</button>
+        </div>
+      `;
+      wireUnlockButtons(box);
+      $('storyMoonBtn').onclick = () => downloadStoriesCard({
+        eyebrow: 'Vínculo Astral • Compatibilidade Lunar',
+        title: `${moonA.name} + ${moonB.name}`,
+        bigMetric: `${moonScore}%`,
+        metricLabel: `Luz ${moonA.illum}% + ${moonB.illum}%`,
+        quote: `Caminho de Vida ${numA.lifePath} (${numA.lpInfo.title}) • ${numA.chinese.animal} de ${numA.chineseElem}`,
+        metaLine: `Ano Pessoal 2027: ${numA.py2027}`,
+        filename: 'vinculo-astral-luas-numerologia.png'
+      });
+    }
+    $('calcLuaNumBtn').onclick = renderLuaNum;
+
+    // =========================================================================
+    // TAB 7: VIP MEMBERS AREA + CONTEXT-AWARE GEMINI FREE TIER AI CHAT
+    // =========================================================================
+    const chatState = {
+      messages: [
+        { role: 'model', text: 'Olá! Sou o Consultor Astral do Vínculo Astral. Já consigo ler os dados que você calculou nas outras abas (sinastria, pós-término, mapa astral, luas e numerologia). O que você gostaria de entender melhor agora?' }
+      ],
+      busy: false
+    };
+
+    function getChatQuota() {
+      const today = new Date().toISOString().slice(0, 10);
+      try {
+        const raw = JSON.parse(localStorage.getItem(CONFIG.chatQuotaKey) || '{}');
+        if (raw.day !== today) return { day: today, used: 0 };
+        return { day: today, used: Number(raw.used) || 0 };
+      } catch { return { day: today, used: 0 }; }
+    }
+    function incChatQuota() {
+      const q = getChatQuota();
+      q.used += 1;
+      try { localStorage.setItem(CONFIG.chatQuotaKey, JSON.stringify(q)); } catch {}
+      return q;
+    }
+
+    function buildUserContextSummary() {
+      const parts = [];
+      if (state.lastSynastry) {
+        const s = state.lastSynastry;
+        parts.push(`Sinastria calculada: ${s.nA} (${s.compat.a.name}, Lua ${s.natalA.moon.sign.name}, Vênus ${s.natalA.venus.sign.name}) + ${s.nB} (${s.compat.b.name}, Lua ${s.natalB.moon.sign.name}, Vênus ${s.natalB.venus.sign.name}) | Vínculo: ${s.bond} | Índice ${s.compat.overall}% (Química ${s.compat.chem}%, Comunicação ${s.compat.comm}%, Estabilidade ${s.compat.stab}%).`);
+      }
+      if (state.lastNatal) {
+        const n = state.lastNatal.natal;
+        parts.push(`Mapa pessoal (${state.lastNatal.name}): Sol ${n.sun.sign.name}, Lua ${n.moon.sign.name}, Vênus ${n.venus.sign.name}, Marte ${n.mars.sign.name}${n.asc ? `, Ascendente ${n.asc.sign.name}` : ''}.`);
+      }
+      if (state.lastLuaNum) {
+        const l = state.lastLuaNum;
+        parts.push(`Luas: ${l.moonA.name} (${l.moonA.illum}%) + ${l.moonB.name} (${l.moonB.illum}%) = encaixe ${l.moonScore}%. Numerologia Pessoa 1: Caminho de Vida ${l.numA.lifePath} (${l.numA.lpInfo.title}), Ano Pessoal 2027 = ${l.numA.py2027}, Zodíaco Chinês = ${l.numA.chinese.animal} de ${l.numA.chineseElem}.`);
+      }
+      return parts.join(' ');
+    }
+
+    function localSmartFallback(prompt) {
+      const p = (prompt || '').toLowerCase();
+      const s = state.lastSynastry;
+      const l = state.lastLuaNum;
+      if (p.includes('término') || p.includes('termino') || p.includes('mensagem') || p.includes('ex')) {
+        const ex = SIGNS[Number($('bSignEx').value || 7)];
+        return `[Modo Prévia Local — ative a chave gratuita Gemini na Cloudflare para respostas 100% livres]\n\nSobre ${ex.name} (${ex.element}): orgulho ${ex.breakup.pride}% e saudade ${ex.breakup.nostalgia}%. Evite agir no impulso: ${ex.breakup.never_text}\n\nSugestão madura: “${ex.breakup.mature_texts[0]}”`;
+      }
+      if (p.includes('sinastria') || p.includes('combina') || p.includes('casal')) {
+        if (s) {
+          return `[Modo Prévia Local]\n\nEntre ${s.nA} (${s.compat.a.name}) e ${s.nB} (${s.compat.b.name}): índice ${s.compat.overall}% (${s.compat.aspect}).\n• Ponto forte: ${s.compat.hook}\n• Atrito para cuidar: ${s.compat.friction}\n• Dica prática: ${s.compat.conquest}`;
+        }
+      }
+      if (p.includes('2027') || p.includes('ano')) {
+        const py = l ? `Seu Ano Pessoal 2027 é ${l.numA.py2027}: ${l.numA.pyText}` : 'Calcule sua data na aba Lua & Numerologia para eu ler seu Ano Pessoal 2027.';
+        return `[Modo Prévia Local]\n\n${py}\nLembre das 3 datas de Mercúrio Retrógrado 2027: 09 fev–03 mar, 10 jun–04 jul e 07 out–28 out.`;
+      }
+      return `[Modo Prévia Local]\n\nAssim que a chave gratuita do Google AI Studio (GEMINI_API_KEY) for adicionada na Cloudflare Pages, eu respondo qualquer pergunta de forma livre e personalizada sobre o seu mapa! Por enquanto, já posso orientar sobre sinastria, pós-término ou 2027 pelos botões rápidos acima.`;
+    }
+
+    function renderVipArea() {
+      const box = $('vipAreaContent');
+      if (!state.vip) {
+        box.innerHTML = lockedBlockHtml(
+          'Área VIP &amp; Consultor Astral IA Exclusivos',
+          'Desbloqueie os 4 PDFs da coleção (134 páginas) + o Consultor Astral IA 24h que já lê automaticamente o seu mapa, sua sinastria, fases da lua e numerologia.',
+          `<div class="vip-downloads">
+            <div class="vip-dl-card"><span class="vtag">Volume 1</span><strong>Dossiê de Compatibilidade</strong><span>54 páginas A4 • PDF</span></div>
+            <div class="vip-dl-card"><span class="vtag">Volume 2</span><strong>Guia Pós-Término</strong><span>36 páginas A4 • PDF</span></div>
+            <div class="vip-dl-card"><span class="vtag">Bônus</span><strong>Almanaque 2027 &amp; Diário</strong><span>32 páginas A4 • PDF</span></div>
+            <div class="vip-dl-card"><span class="vtag">Exclusivo VIP</span><strong>Consultor Astral IA</strong><span>15 perguntas/dia • Gemini</span></div>
+          </div>
+          <div class="chat-shell"><div class="chat-messages" style="height:170px;">
+            <div class="cmsg cmsg-bot">Olá! Já li sua sinastria e sua fase da lua. Como posso ajudar você hoje?</div>
+            <div class="cmsg cmsg-user">Devo mandar mensagem depois de uma semana em silêncio?</div>
+          </div></div>`
+        );
+        wireUnlockButtons(box);
+        return;
+      }
+
+      const q = getChatQuota();
+      const left = Math.max(0, CONFIG.chatDailyLimit - q.used);
+      const ctxText = buildUserContextSummary() || 'Calcule uma sinastria ou mapa para eu personalizar ainda mais!';
+
+      box.innerHTML = `
+        <div class="vip-downloads">
+          <div class="vip-dl-card"><span class="vtag">Volume 1 • 54p</span><strong>Dossiê de Compatibilidade</strong><span>Disponível na Área de Membros Kiwify</span></div>
+          <div class="vip-dl-card"><span class="vtag">Volume 2 • 36p</span><strong>Guia Pós-Término &amp; Ex</strong><span>Disponível na Área de Membros Kiwify</span></div>
+          <div class="vip-dl-card"><span class="vtag">Order Bump • 32p</span><strong>Almanaque 2027 &amp; Diário</strong><span>Disponível na Área de Membros Kiwify</span></div>
+          <div class="vip-dl-card"><span class="vtag">Introdução • 12p</span><strong>Guia Essencial Gratuito</strong><span>Liberado na Área de Membros Kiwify</span></div>
+        </div>
+        <div class="chat-shell">
+          <div class="chat-head">
+            <div class="chat-head-info">
+              <img src="img/logo.png" alt="Consultor Astral" />
+              <div>
+                <div class="chat-head-title">Consultor Astral IA</div>
+                <div class="chat-head-sub">Treinado em Sinastria, Pós-Término, Lua, Numerologia &amp; 2027</div>
+              </div>
+            </div>
+            <span class="chat-quota" id="chatQuotaBadge">${left}/${CONFIG.chatDailyLimit} hoje</span>
+          </div>
+          <div class="chat-ctx-bar">
+            <span><strong>Contexto lido:</strong> ${ctxText.slice(0, 145)}${ctxText.length > 145 ? '…' : ''}</span>
+          </div>
+          <div class="chat-messages" id="chatMessages"></div>
+          <div class="chat-chips">
+            <button type="button" class="chat-chip" data-ask="Analise nossa sinastria e dê 3 conselhos práticos.">Analise nossa sinastria</button>
+            <button type="button" class="chat-chip" data-ask="Devo mandar mensagem após o término ou dar espaço?">Devo mandar mensagem?</button>
+            <button type="button" class="chat-chip" data-ask="Como posso alinhar meu ano de 2027 na numerologia e signos?">Como alinhar meu 2027?</button>
+            <button type="button" class="chat-chip" data-ask="Explique minha Lua e minha Vênus no amor.">Explique minha Lua e Vênus</button>
+          </div>
+          <form class="chat-form" id="chatForm">
+            <input type="text" id="chatInput" placeholder="Pergunte sobre seu mapa, compatibilidade, término ou 2027..." autocomplete="off" />
+            <button type="submit" class="btn btn-gold btn-sm" id="chatSendBtn">Enviar</button>
+          </form>
+          <div class="chat-privacy">Aviso de privacidade: não envie CPF, senhas ou dados bancários. Conteúdo reflexivo e educativo.</div>
+        </div>
+      `;
+
+      paintChatMessages();
+      box.querySelectorAll('.chat-chip').forEach(ch => ch.onclick = () => sendChatMessage(ch.dataset.ask));
+      $('chatForm').onsubmit = e => {
+        e.preventDefault();
+        const txt = ($('chatInput').value || '').trim();
+        if (!txt) return;
+        $('chatInput').value = '';
+        sendChatMessage(txt);
+      };
+    }
+
+    function paintChatMessages() {
+      const el = $('chatMessages');
+      if (!el) return;
+      el.innerHTML = chatState.messages.map(m =>
+        `<div class="cmsg ${m.role === 'user' ? 'cmsg-user' : 'cmsg-bot'}">${escapeHtml(m.text)}</div>`
+      ).join('') + (chatState.busy ? `<div class="cmsg cmsg-bot" style="opacity:0.7;">Consultando seu mapa…</div>` : '');
+      el.scrollTop = el.scrollHeight;
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    }
+
+    async function sendChatMessage(text) {
+      if (chatState.busy) return;
+      const q = getChatQuota();
+      if (q.used >= CONFIG.chatDailyLimit) {
+        showToast('Você atingiu seu limite de 15 perguntas de hoje. Volte amanhã!');
+        return;
+      }
+      chatState.messages.push({ role: 'user', text });
+      chatState.busy = true;
+      paintChatMessages();
+
+      let reply = '';
+      try {
+        const res = await fetch(CONFIG.chatApiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            vipCode: CONFIG.vipCode,
+            message: text,
+            context: buildUserContextSummary(),
+            history: chatState.messages.slice(-7, -1)
+          })
+        });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        reply = data.reply || localSmartFallback(text);
+      } catch {
+        reply = localSmartFallback(text);
+      }
+
+      incChatQuota();
+      chatState.messages.push({ role: 'model', text: reply });
+      chatState.busy = false;
+      paintChatMessages();
+      const left = Math.max(0, CONFIG.chatDailyLimit - getChatQuota().used);
+      if ($('chatQuotaBadge')) $('chatQuotaBadge').textContent = `${left}/${CONFIG.chatDailyLimit} hoje`;
+    }
+
+    // Init
+    $('nCity').innerHTML = CAPITALS.map((c, i) => `<option value="${i}">${c.name}</option>`).join('');
+    populateSignSelect('bSignEx', 7); // Escorpião
+    populateSignSelect('bSignMe', 1); // Touro
+    applyCheckoutLinks();
+    syncVipUi();
+    updateSavedBadge();
+    init2027();
+    initOracle();
+    renderSynastry(true); // Show live sample result right away!
+    renderBreakup();
+    renderNatal();
+    renderLuaNum();
+    renderVipArea();
+  })();
+  </script>
+</body>
+</html>
