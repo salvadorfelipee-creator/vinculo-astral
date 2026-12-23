@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17172b">
+  <title>Vínculo Astral — Prévia da área de membros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="preview-note">Prévia de design · Dados ilustrativos · Nenhum e-mail será enviado</div>
+  <div id="login" class="login-layout">
+    <header class="login-header"><a class="wordmark" href="#login" aria-label="Vínculo Astral, início"><span class="brand-mark" aria-hidden="true">◒</span><span>vínculo<br><b>astral</b></span></a><span class="header-caption">ÁREA DE MEMBROS</span></header>
+    <main class="login-main">
+      <div class="login-copy"><h1>Um tempo para<br><em>olhar para dentro.</em></h1><p>Entre para continuar suas leituras e acompanhar sua jornada.</p><div class="login-illustration" aria-hidden="true"><span></span><span></span><span></span><span></span></div></div>
+      <section class="login-panel" aria-labelledby="login-title">
+        <div id="login-form-view"><h2 id="login-title">Entre na sua conta</h2><p class="intro">Vamos enviar um link de acesso para seu e-mail.</p><form id="login-form"><label for="email">E-mail da compra</label><input id="email" name="email" type="email" placeholder="voce@exemplo.com" autocomplete="email" required><p class="field-help">Use o mesmo e-mail que você usou na compra.</p><button class="primary" type="submit">Enviar link de acesso <span aria-hidden="true">→</span></button></form><p class="privacy">O link será pessoal e terá validade limitada.</p><div class="login-divider"></div><button type="button" class="preview-link" id="preview-today">Conhecer a tela Hoje <span aria-hidden="true">↗</span></button><p class="demo-caption">Prévia com dados de exemplo</p></div>
+        <div id="sent-view" hidden><button class="back" id="back-login" type="button">← Voltar</button><h2>Confira seu e-mail</h2><p class="intro">Na versão final, o link de acesso será enviado para <strong id="email-display"></strong>.</p><div class="notice">Esta é uma demonstração visual. Nenhum e-mail foi enviado.</div><button class="primary" id="enter-demo" type="button">Ver a tela Hoje <span aria-hidden="true">→</span></button></div>
+      </section>
+    </main><footer class="login-footer"><span>Astrologia para entender seus vínculos.</span><span>VÍNCULO ASTRAL</span></footer>
+  </div>
+  <div id="app" class="app-layout" hidden>
+    <aside class="sidebar"><a class="wordmark" href="#hoje"><span class="brand-mark" aria-hidden="true">◒</span><span>vínculo<br><b>astral</b></span></a><nav class="side-nav" aria-label="Navegação principal"><a class="active" href="#hoje">◫ <span>Hoje</span></a><button type="button" data-placeholder="Jornada">◷ <span>Jornada</span></button><button type="button" data-placeholder="Ferramentas">✳ <span>Ferramentas</span></button><button type="button" data-placeholder="Materiais">▤ <span>Materiais</span></button><button type="button" data-placeholder="Perfil">◯ <span>Perfil</span></button></nav><div class="sidebar-bottom"><span>SEU ESPAÇO</span><p>Uma leitura de cada vez.</p><button id="logout" type="button">Sair da prévia ↗</button></div></aside>
+    <main id="hoje" class="dashboard"><header class="app-header"><div class="mobile-brand">vínculo <em>astral</em></div><span class="date" id="date"></span><button type="button" class="avatar" data-placeholder="Perfil" aria-label="Abrir perfil">V</button></header>
+      <div class="dashboard-inner"><section class="greeting"><h1>Bom ter você aqui.</h1><p>Um pouco de clareza para o seu dia.</p></section>
+        <div class="today-grid"><section class="moon-panel" aria-labelledby="moon-title"><div class="moon-copy"><p class="small-label">A LUA HOJE <span>· EXEMPLO</span></p><h2 id="moon-title">Lua crescente</h2><p>Um bom momento para cuidar do que você quer ver crescer.</p><button class="text-link" type="button" data-placeholder="Calendário lunar">Ver calendário lunar <span>↗</span></button></div><div class="moon" aria-hidden="true"></div></section>
+        <section class="daily" aria-labelledby="daily-title"><div class="daily-header"><p class="small-label">LEITURA DO DIA <span>· EXEMPLO</span></p><span class="sign">♉ Touro</span></div><h2 id="daily-title">O que merece sua atenção hoje?</h2><p>Uma conversa sincera pode ser mais simples do que você imagina. Comece dizendo o que sente, sem tentar antecipar a resposta.</p><p class="daily-footer">PARA REFLETIR <span>O que você precisa dizer com calma?</span></p></section></div>
+        <section class="journey" aria-labelledby="journey-title"><div class="journey-top"><div><p class="small-label">SUA JORNADA <span>· EXEMPLO</span></p><h2 id="journey-title">Comece por você</h2><p>Semana 1 de 4 · Clareza e autoconhecimento</p></div><div class="progress-label"><span>SEU PROGRESSO</span><strong>1 <i>/ 4</i></strong></div></div><div class="progress-track"><span></span></div><div class="journey-action"><div><span class="step-number">01</span><div><h3>Reconheça seus padrões</h3><p>Uma leitura curta para começar a entender seus vínculos.</p></div></div><button class="primary" type="button" data-placeholder="Jornada">Continuar jornada <span aria-hidden="true">→</span></button></div></section>
+        <section class="explore"><div><h2>Conheça seus vínculos</h2></div><button type="button" data-placeholder="Sinastria">Abrir sinastria <span>↗</span></button></section><p id="app-message" class="app-message" role="status" hidden></p>
+      </div></main>
+    <nav class="bottom-nav" aria-label="Navegação principal"><a href="#hoje" class="active"><span>◫</span>Hoje</a><button type="button" data-placeholder="Jornada"><span>◷</span>Jornada</button><button type="button" data-placeholder="Ferramentas"><span>✳</span>Ferramentas</button><button type="button" data-placeholder="Materiais"><span>▤</span>Materiais</button><button type="button" data-placeholder="Perfil"><span>◯</span>Perfil</button></nav>
+  </div>
+  <script src="./preview.js"></script>
+</body>
+</html>
